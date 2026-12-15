@@ -98,22 +98,15 @@ let editState = null;
 let basicLang = "zh-CN";
 $("token").value = token;
 
-/* 本地草稿：即使 GitHub 保存失败，刷新页面也能找回改动 */
-(function restoreDraft() {
-  try {
-    const raw = localStorage.getItem("site-admin-draft");
-    if (!raw) return;
-    const d = JSON.parse(raw);
-    if (d && d.DATA && d.DATA.projects && d.DATA.articles) {
-      DATA.projects = d.DATA.projects;
-      DATA.articles = d.DATA.articles;
-    }
-  } catch (e) { /* 草稿损坏就忽略 */ }
-})();
+/* 本地草稿：仅在 GitHub 保存失败时存一份备份，页面加载时不自动恢复
+   （避免旧草稿覆盖 GitHub 最新数据导致文章丢失） */
 function saveDraft() {
   try {
     localStorage.setItem("site-admin-draft", JSON.stringify({ DATA: DATA }));
   } catch (e) { /* 超出容量就忽略 */ }
+}
+function clearDraft() {
+  try { localStorage.removeItem("site-admin-draft"); } catch (e) {}
 }
 
 function status(msg, ok) {
@@ -137,6 +130,7 @@ async function connect() {
     status("连接失败：" + r.status + hint, false); return false;
   }
   sha = (await r.json()).sha;
+  clearDraft();  // 已连上 GitHub，以真实数据为准，丢弃旧草稿
   status("已连接，可以编辑");
   return true;
 }
@@ -201,8 +195,10 @@ $("save").onclick = async () => {
   });
   if (r.ok) {
     sha = (await r.json()).content.sha;
+    clearDraft();  // 保存成功，草稿已无必要
     status("已保存，约 1 分钟后网站更新");
   } else {
+    saveDraft();   // 保存失败，把改动存本地，刷新不丢
     const j = await r.json().catch(() => ({}));
     let msg = j.message || r.status;
     if (/not accessible/i.test(msg)) {
