@@ -264,13 +264,18 @@ setTimeout(function () {
   })();
 }, 250);
 
-/* 滚动淡入 */
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-  });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+/* 滚动淡入：基于 scroll 位置检测，保证每张卡片滚到就一定显示 */
+const revealEls = [...document.querySelectorAll(".reveal")];
+function revealCheck() {
+  const line = innerHeight * 0.92; // 视口下方 92% 处为触发线
+  for (const el of revealEls) {
+    if (el.classList.contains("in")) continue;
+    if (el.getBoundingClientRect().top <= line) el.classList.add("in");
+  }
+}
+addEventListener("scroll", revealCheck, { passive: true });
+addEventListener("load", revealCheck);
+revealCheck();
 
 /* 导航高亮：scroll 位置直接计算（最可靠，支持超高区块） */
 const pagesEls = [...document.querySelectorAll(".main section.page")];
