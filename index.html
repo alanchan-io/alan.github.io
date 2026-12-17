@@ -66,6 +66,7 @@
       <h2 id="hProjects" class="reveal"></h2>
       <p class="section-note reveal" id="noteProjects"></p>
       <div class="grid" id="projectGrid"></div>
+      <div class="pagination" id="projectPagination" aria-label="分页"></div>
     </section>
 
     <section class="page" id="articles">
@@ -136,16 +137,45 @@ $("copyright").textContent = T("copyright");
 $("socials").innerHTML = DATA.socials.map(s =>
   `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`).join("");
 
-$("projectGrid").innerHTML = DATA.projects.map((p, idx) => `
-  <article class="card reveal" data-href="${L(p.detail)}" style="transition-delay:${Math.min(idx,9)*70}ms">
-    <h3>${C(p,"title")}</h3>
-    <p>${C(p,"desc")}</p>
-    <div class="tags">${C(p,"tags").map(t=>`<span>${t}</span>`).join("")}</div>
-    <div class="btn-row">
-      <button class="btn btn-primary" type="button">${T("viewDetail")}</button>
-      <a class="btn btn-ghost" href="${p.download}" target="_blank" rel="noopener" data-noroute>${T("download")}</a>
-    </div>
-  </article>`).join("");
+/* 项目分页：每页 9 个，翻页显示其余项目 */
+const PAGE_SIZE = 9;
+let projPage = 0;
+const totalPages = () => Math.max(1, Math.ceil(DATA.projects.length / PAGE_SIZE));
+
+function renderProjects(page) {
+  const total = totalPages();
+  projPage = Math.max(0, Math.min(page, total - 1));
+  const list = DATA.projects.slice(projPage * PAGE_SIZE, (projPage + 1) * PAGE_SIZE);
+  $("projectGrid").innerHTML = list.map((p, idx) => `
+    <article class="card reveal in" data-href="${L(p.detail)}" style="transition-delay:${Math.min(idx,9)*50}ms">
+      <h3>${C(p,"title")}</h3>
+      <p>${C(p,"desc")}</p>
+      <div class="tags">${C(p,"tags").map(t=>`<span>${t}</span>`).join("")}</div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="button">${T("viewDetail")}</button>
+        <a class="btn btn-ghost" href="${p.download}" target="_blank" rel="noopener" data-noroute>${T("download")}</a>
+      </div>
+    </article>`).join("");
+
+  // 分页控件：上一页 + 页码 + 下一页
+  const pag = $("projectPagination");
+  if (total <= 1) { pag.innerHTML = ""; return; }
+  let html = `<button class="page-btn" data-page="prev" ${projPage === 0 ? "disabled" : ""}>←</button>`;
+  for (let i = 0; i < total; i++) {
+    html += `<button class="page-btn ${i === projPage ? "active" : ""}" data-page="${i}">${i + 1}</button>`;
+  }
+  html += `<button class="page-btn" data-page="next" ${projPage === total - 1 ? "disabled" : ""}>→</button>`;
+  pag.innerHTML = html;
+  pag.querySelectorAll(".page-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const v = btn.dataset.page;
+      const next = v === "prev" ? projPage - 1 : v === "next" ? projPage + 1 : parseInt(v, 10);
+      renderProjects(next);
+      $("projects").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+}
+renderProjects(0);
 
 /* 文章搜索 + 筛选 */
 const articleSearch = $("articleSearch");
@@ -367,23 +397,24 @@ if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
   })();
 }
 
-/* 卡片 3D 倾斜 + 内部发光跟随鼠标 */
+/* 卡片 3D 倾斜 + 内部发光跟随鼠标：事件委托到容器，翻页后依然有效，且只绑定一次（低开销） */
 if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
-  document.querySelectorAll(".card").forEach(card => {
-    card.addEventListener("mousemove", e => {
-      const r = card.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width;
-      const py = (e.clientY - r.top) / r.height;
-      const x = px - 0.5, y = py - 0.5;
-      card.style.setProperty("--rx", (-y * 12).toFixed(2) + "deg");
-      card.style.setProperty("--ry", (x * 16).toFixed(2) + "deg");
-      card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
-      card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
-    });
-    card.addEventListener("mouseleave", () => {
-      card.style.setProperty("--rx", "0deg");
-      card.style.setProperty("--ry", "0deg");
-    });
+  const tiltGrid = $("projectGrid");
+  tiltGrid.addEventListener("mousemove", e => {
+    const card = e.target.closest(".card");
+    if (!card) return;
+    const r = card.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width;
+    const py = (e.clientY - r.top) / r.height;
+    const x = px - 0.5, y = py - 0.5;
+    card.style.setProperty("--rx", (-y * 12).toFixed(2) + "deg");
+    card.style.setProperty("--ry", (x * 16).toFixed(2) + "deg");
+    card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+    card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+  });
+  tiltGrid.addEventListener("mouseout", e => {
+    const card = e.target.closest(".card");
+    if (card) { card.style.setProperty("--rx", "0deg"); card.style.setProperty("--ry", "0deg"); }
   });
 }
 </script>
