@@ -1,5 +1,5 @@
 /* 数据文件 —— 内容由管理页生成，可直接修改 */
-const USER = "alanchan20121201-prog";
+const USER = "alanchan-io";
 const G = "https://github.com/" + USER;
 const DL = (repo, tag, file) => G + "/" + repo + "/releases/download/" + tag + "/" + file;
 const ZIP = (repo, branch) => G + "/" + repo + "/archive/refs/heads/" + (branch || "main") + ".zip";
@@ -326,7 +326,7 @@ const DATA = {
   "socials": [
     {
       "label": "GitHub",
-      "url": "https://github.com/alanchan20121201-prog"
+      "url": "https://github.com/alanchan-io"
     }
   ],
   "projects": [
@@ -782,9 +782,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/corpus-canvas",
+      "github": "https://github.com/alanchan-io/corpus-canvas",
       "detail": "detail.html?id=corpus-canvas",
-      "download": "https://github.com/alanchan20121201-prog/corpus-canvas/releases/download/v1.5.8/CorpusCanvas-Portable-1.5.8.exe"
+      "download": "https://github.com/alanchan-io/corpus-canvas/releases/download/v1.5.8/CorpusCanvas-Portable-1.5.8.exe"
     },
     {
       "repo": "Toolbox",
@@ -840,9 +840,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/Toolbox",
+      "github": "https://github.com/alanchan-io/Toolbox",
       "detail": "detail.html?id=Toolbox",
-      "download": "https://github.com/alanchan20121201-prog/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
+      "download": "https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
     },
     {
       "repo": "CoreFactory",
@@ -904,9 +904,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/CoreFactory",
+      "github": "https://github.com/alanchan-io/CoreFactory",
       "detail": "detail.html?id=CoreFactory",
-      "download": "https://github.com/alanchan20121201-prog/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
+      "download": "https://github.com/alanchan-io/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
     },
     {
       "repo": "TopMostPin",
@@ -968,9 +968,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/TopMostPin",
+      "github": "https://github.com/alanchan-io/TopMostPin",
       "detail": "detail.html?id=TopMostPin",
-      "download": "https://github.com/alanchan20121201-prog/TopMostPin/releases/download/window/TopMostPin.exe"
+      "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
     },
     {
       "repo": "Note-app",
@@ -1032,9 +1032,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/Note-app",
+      "github": "https://github.com/alanchan-io/Note-app",
       "detail": "detail.html?id=Note-app",
-      "download": "https://github.com/alanchan20121201-prog/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
+      "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
     },
     {
       "repo": "Password-Generator",
@@ -1096,9 +1096,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/Password-Generator",
+      "github": "https://github.com/alanchan-io/Password-Generator",
       "detail": "detail.html?id=Password-Generator",
-      "download": "https://github.com/alanchan20121201-prog/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
+      "download": "https://github.com/alanchan-io/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
     },
     {
       "repo": "File-Transfer",
@@ -1160,9 +1160,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/File-Transfer",
+      "github": "https://github.com/alanchan-io/File-Transfer",
       "detail": "detail.html?id=File-Transfer",
-      "download": "https://github.com/alanchan20121201-prog/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
+      "download": "https://github.com/alanchan-io/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
     },
     {
       "repo": "PixelPet",
@@ -1224,9 +1224,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/PixelPet",
+      "github": "https://github.com/alanchan-io/PixelPet",
       "detail": "detail.html?id=PixelPet",
-      "download": "https://github.com/alanchan20121201-prog/PixelPet/releases/download/v1.0.0/PixelPet-zh-CN.exe"
+      "download": "https://github.com/alanchan-io/PixelPet/releases/download/v1.0.0/PixelPet-zh-CN.exe"
     },
     {
       "repo": "GhostNote",
@@ -1288,9 +1288,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/GhostNote",
+      "github": "https://github.com/alanchan-io/GhostNote",
       "detail": "detail.html?id=GhostNote",
-      "download": "https://github.com/alanchan20121201-prog/GhostNote/releases/download/v1.1.0/GhostNote-zh-cn-v1.1.0-win-x64.exe"
+      "download": "https://github.com/alanchan-io/GhostNote/releases/download/v1.1.0/GhostNote-zh-cn-v1.1.0-win-x64.exe"
     },
     {
       "repo": "Chinese-English-bilingual-translation",
@@ -1352,9 +1352,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/Chinese-English-bilingual-translation",
+      "github": "https://github.com/alanchan-io/Chinese-English-bilingual-translation",
       "detail": "detail.html?id=Chinese-English-bilingual-translation",
-      "download": "https://github.com/alanchan20121201-prog/Chinese-English-bilingual-translation/archive/refs/heads/main.zip"
+      "download": "https://github.com/alanchan-io/Chinese-English-bilingual-translation/archive/refs/heads/main.zip"
     },
     {
       "repo": "ClipHist",
@@ -1416,9 +1416,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/ClipHist",
+      "github": "https://github.com/alanchan-io/ClipHist",
       "detail": "detail.html?id=ClipHist",
-      "download": "https://github.com/alanchan20121201-prog/ClipHist/releases/download/v1.0.0/ClipHist-zh-CN.exe"
+      "download": "https://github.com/alanchan-io/ClipHist/releases/download/v1.0.0/ClipHist-zh-CN.exe"
     },
     {
       "repo": "nanotimer",
@@ -1480,9 +1480,9 @@ const DATA = {
           ]
         }
       },
-      "github": "https://github.com/alanchan20121201-prog/nanotimer",
+      "github": "https://github.com/alanchan-io/nanotimer",
       "detail": "detail.html?id=nanotimer",
-      "download": "https://github.com/alanchan20121201-prog/nanotimer/releases/download/v1.1.8/nanotimer-1.1.8-portable.exe"
+      "download": "https://github.com/alanchan-io/nanotimer/releases/download/v1.1.8/nanotimer-1.1.8-portable.exe"
     }
   ],
   "articles": []

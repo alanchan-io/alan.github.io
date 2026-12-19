@@ -18,7 +18,7 @@ import re
 import urllib.request
 from datetime import datetime
 
-USERNAME = "alanchan20121201-prog"
+USERNAME = "alanchan-io"
 SITE_REPO = "alan.github.io"
 EXCLUDE = {USERNAME.lower(), SITE_REPO.lower()}
 LANGS6 = ["zh-CN", "zh-TW", "ja", "en", "ko", "es"]
