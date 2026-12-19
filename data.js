@@ -331,6 +331,119 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "nanotimer",
+      "tag": "v1.1.8",
+      "file": "nanotimer-1.1.8-portable.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "nanotimer",
+          "desc": "无边框透明悬浮倒计时、秒表与番茄钟，四种显示模式与语言，支持应用内更新。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "计时器"
+          ]
+        },
+        "zh-TW": {
+          "title": "nanotimer",
+          "desc": "無邊框透明懸浮倒數計時、碼表與番茄鐘，四種顯示模式與語言，支援應用程式內更新。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "計時器"
+          ]
+        },
+        "ja": {
+          "title": "nanotimer",
+          "desc": "枠なし透明のフローティングタイマー、ストップウォッチ、ポモドーロタイマー。4 つの表示モードと言語に対応し、アプリ内アップデートも可能。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "タイマー"
+          ]
+        },
+        "en": {
+          "title": "nanotimer",
+          "desc": "A frameless, transparent floating countdown, stopwatch and Pomodoro timer with four display modes and languages, plus in-app updates.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "Timer"
+          ]
+        },
+        "ko": {
+          "title": "nanotimer",
+          "desc": "테두리 없는 투명 플로팅 카운트다운·스톱워치·포모도로 타이머. 네 가지 표시 모드와 언어를 지원하며 앱 내 업데이트가 가능합니다.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "타이머"
+          ]
+        },
+        "es": {
+          "title": "nanotimer",
+          "desc": "Un temporizador flotante transparente sin marco: cuenta atrás, cronómetro y Pomodoro. Cuatro modos de visualización e idiomas, con actualizaciones dentro de la app.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "Temporizador"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/nanotimer",
+      "detail": "detail.html?id=nanotimer",
+      "download": "https://github.com/alanchan-io/nanotimer/releases/download/v1.1.8/nanotimer-1.1.8-portable.exe"
+    },
+    {
+      "repo": "kotoba-dojo",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "kotoba-dojo",
+          "desc": "日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "kotoba-dojo",
+          "desc": "日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "kotoba-dojo",
+          "desc": "日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "kotoba-dojo",
+          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "kotoba-dojo",
+          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "kotoba-dojo",
+          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "corpus-canvas",
       "tag": "v1.5.8",
       "file": "CorpusCanvas-Portable-1.5.8.exe",
@@ -1244,55 +1357,6 @@ const DATA = {
       "download": "https://github.com/alanchan-io/Chinese-English-bilingual-translation/archive/refs/heads/main.zip"
     },
     {
-      "repo": "alanchan20121201-prog",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
       "repo": "downloads-organizer",
       "tag": "",
       "file": "",
@@ -1440,55 +1504,6 @@ const DATA = {
       }
     },
     {
-      "repo": "kotoba-dojo",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "kotoba-dojo",
-          "desc": "日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "kotoba-dojo",
-          "desc": "日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "kotoba-dojo",
-          "desc": "日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
       "repo": "CoreFactory",
       "tag": "v0.4.0",
       "file": "CoreFactory2D.exe",
@@ -1617,68 +1632,53 @@ const DATA = {
       "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
     },
     {
-      "repo": "nanotimer",
-      "tag": "v1.1.8",
-      "file": "nanotimer-1.1.8-portable.exe",
+      "repo": "alanchan20121201-prog",
+      "tag": "",
+      "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "nanotimer",
-          "desc": "无边框透明悬浮倒计时、秒表与番茄钟，四种显示模式与语言，支持应用内更新。",
+          "title": "alanchan20121201-prog",
+          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
           "tags": [
-            "JavaScript",
-            "Electron",
-            "计时器"
+            "Python"
           ]
         },
         "zh-TW": {
-          "title": "nanotimer",
-          "desc": "無邊框透明懸浮倒數計時、碼表與番茄鐘，四種顯示模式與語言，支援應用程式內更新。",
+          "title": "alanchan20121201-prog",
+          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
           "tags": [
-            "JavaScript",
-            "Electron",
-            "計時器"
+            "Python"
           ]
         },
         "ja": {
-          "title": "nanotimer",
-          "desc": "枠なし透明のフローティングタイマー、ストップウォッチ、ポモドーロタイマー。4 つの表示モードと言語に対応し、アプリ内アップデートも可能。",
+          "title": "alanchan20121201-prog",
+          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
           "tags": [
-            "JavaScript",
-            "Electron",
-            "タイマー"
+            "Python"
           ]
         },
         "en": {
-          "title": "nanotimer",
-          "desc": "A frameless, transparent floating countdown, stopwatch and Pomodoro timer with four display modes and languages, plus in-app updates.",
+          "title": "alanchan20121201-prog",
+          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
           "tags": [
-            "JavaScript",
-            "Electron",
-            "Timer"
+            "Python"
           ]
         },
         "ko": {
-          "title": "nanotimer",
-          "desc": "테두리 없는 투명 플로팅 카운트다운·스톱워치·포모도로 타이머. 네 가지 표시 모드와 언어를 지원하며 앱 내 업데이트가 가능합니다.",
+          "title": "alanchan20121201-prog",
+          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
           "tags": [
-            "JavaScript",
-            "Electron",
-            "타이머"
+            "Python"
           ]
         },
         "es": {
-          "title": "nanotimer",
-          "desc": "Un temporizador flotante transparente sin marco: cuenta atrás, cronómetro y Pomodoro. Cuatro modos de visualización e idiomas, con actualizaciones dentro de la app.",
+          "title": "alanchan20121201-prog",
+          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
           "tags": [
-            "JavaScript",
-            "Electron",
-            "Temporizador"
+            "Python"
           ]
         }
-      },
-      "github": "https://github.com/alanchan-io/nanotimer",
-      "detail": "detail.html?id=nanotimer",
-      "download": "https://github.com/alanchan-io/nanotimer/releases/download/v1.1.8/nanotimer-1.1.8-portable.exe"
+      }
     }
   ],
   "articles": []
