@@ -331,6 +331,55 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "context-compress",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "context-compress",
+          "desc": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留81.6%的细节（9330个原子）。",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "context-compress",
+          "desc": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上81.6%細節保留 (9330原子)。",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "context-compress",
+          "desc": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上で81.6%の詳細保持率 (9330 atoms)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "context-compress",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "context-compress",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "context-compress",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "PrismRT",
       "tag": "",
       "file": "",
