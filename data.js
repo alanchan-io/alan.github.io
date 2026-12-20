@@ -331,47 +331,47 @@ const DATA = {
   ],
   "projects": [
     {
-      "repo": "context-compress",
+      "repo": "Axima-Flux",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "context-compress",
-          "desc": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留81.6%的细节（9330个原子）。",
+          "title": "Axima-Flux",
+          "desc": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为81.6%。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "context-compress",
-          "desc": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上81.6%細節保留 (9330原子)。",
+          "title": "Axima-Flux",
+          "desc": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留81.6%細節 (9330原子)。",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "context-compress",
-          "desc": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上で81.6%の詳細保持率 (9330 atoms)",
+          "title": "Axima-Flux",
+          "desc": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データで81.6%の詳細保持率 (9330 atoms)",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "context-compress",
+          "title": "Axima-Flux",
           "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "context-compress",
+          "title": "Axima-Flux",
           "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "context-compress",
+          "title": "Axima-Flux",
           "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
           "tags": [
             "Python"
@@ -380,47 +380,488 @@ const DATA = {
       }
     },
     {
-      "repo": "PrismRT",
+      "repo": "Axima-Agent",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "PrismRT",
-          "desc": "PrismRT — 零依赖 WebGPU 混合光栅+路径追踪 3D渲染库",
+          "title": "Axima-Agent",
+          "desc": "Axima-Agent",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-Agent",
+          "desc": "Axima-Agent",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-Agent",
+          "desc": "Axima-Agent",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-Agent",
+          "desc": "Axima-Agent",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-Agent",
+          "desc": "Axima-Agent",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-Agent",
+          "desc": "Axima-Agent",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-KIT",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-SPEC",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ja": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "en": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ko": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "es": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-EVOLVE",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-MEM",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-WIRE",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-BENCH",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-GUARD",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-MAP",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-RT",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "PrismRT",
-          "desc": "PrismRT — 零依賴性 WebGPU 混合光栅 + 路徑追蹤 3D繪圖庫",
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
           ]
         },
         "ja": {
-          "title": "PrismRT",
-          "desc": "PrismRT — ゼロ依存性WebGPUハイブリッドレイジング + パストラッシング3Dレンダリングライブラリ",
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
           ]
         },
         "en": {
-          "title": "PrismRT",
+          "title": "Axima-RT",
           "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
           ]
         },
         "ko": {
-          "title": "PrismRT",
+          "title": "Axima-RT",
           "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
-          "title": "PrismRT",
+          "title": "Axima-RT",
           "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
@@ -1728,6 +2169,104 @@ const DATA = {
       "github": "https://github.com/alanchan-io/TopMostPin",
       "detail": "detail.html?id=TopMostPin",
       "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
+    },
+    {
+      "repo": "context-compress",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "context-compress",
+          "desc": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留81.6%的细节（9330个原子）。",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "context-compress",
+          "desc": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上81.6%細節保留 (9330原子)。",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "context-compress",
+          "desc": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上で81.6%の詳細保持率 (9330 atoms)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "context-compress",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "context-compress",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "context-compress",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "PrismRT",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "PrismRT",
+          "desc": "PrismRT — 零依赖 WebGPU 混合光栅+路径追踪 3D渲染库",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "PrismRT",
+          "desc": "PrismRT — 零依賴性 WebGPU 混合光栅 + 路徑追蹤 3D繪圖庫",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "PrismRT",
+          "desc": "PrismRT — ゼロ依存性WebGPUハイブリッドレイジング + パストラッシング3Dレンダリングライブラリ",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "PrismRT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "PrismRT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "PrismRT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
     },
     {
       "repo": "alanchan20121201-prog",
