@@ -331,6 +331,55 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "PrismRT",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "PrismRT",
+          "desc": "PrismRT — 零依赖 WebGPU 混合光栅+路径追踪 3D渲染库",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "PrismRT",
+          "desc": "PrismRT — 零依賴性 WebGPU 混合光栅 + 路徑追蹤 3D繪圖庫",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "PrismRT",
+          "desc": "PrismRT — ゼロ依存性WebGPUハイブリッドレイジング + パストラッシング3Dレンダリングライブラリ",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "PrismRT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "PrismRT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "PrismRT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
       "repo": "nanotimer",
       "tag": "v1.1.8",
       "file": "nanotimer-1.1.8-portable.exe",
