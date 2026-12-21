@@ -331,50 +331,99 @@ const DATA = {
   ],
   "projects": [
     {
-      "repo": "Axima-Flux",
+      "repo": "axima-agent-flux",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-Flux",
-          "desc": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为81.6%。",
+          "title": "axima-agent-flux",
+          "desc": "可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 63.1% 细节保留（5888/9330，可复现）",
           "tags": [
-            "Python"
+            "HTML"
           ]
         },
         "zh-TW": {
-          "title": "Axima-Flux",
-          "desc": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留81.6%細節 (9330原子)。",
+          "title": "axima-agent-flux",
+          "desc": "可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330，可復現）",
           "tags": [
-            "Python"
+            "HTML"
           ]
         },
         "ja": {
-          "title": "Axima-Flux",
-          "desc": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データで81.6%の詳細保持率 (9330 atoms)",
+          "title": "axima-agent-flux",
+          "desc": "検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）",
           "tags": [
-            "Python"
+            "HTML"
           ]
         },
         "en": {
-          "title": "Axima-Flux",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "title": "axima-agent-flux",
+          "desc": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
           "tags": [
-            "Python"
+            "HTML"
           ]
         },
         "ko": {
-          "title": "Axima-Flux",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "title": "axima-agent-flux",
+          "desc": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
           "tags": [
-            "Python"
+            "HTML"
           ]
         },
         "es": {
-          "title": "Axima-Flux",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "title": "axima-agent-flux",
+          "desc": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
           "tags": [
-            "Python"
+            "HTML"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ja": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "en": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ko": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "es": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
           ]
         }
       }
@@ -429,393 +478,1079 @@ const DATA = {
       }
     },
     {
-      "repo": "Axima-KIT",
+      "repo": "axima-rt-texture-atlas",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "title": "axima-rt-texture-atlas",
+          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "title": "axima-rt-texture-atlas",
+          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "title": "axima-rt-texture-atlas",
+          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "title": "axima-rt-texture-atlas",
+          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "title": "axima-rt-texture-atlas",
+          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "title": "axima-rt-texture-atlas",
+          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-SPEC",
+      "repo": "axima-rt-temporal-reprojection",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "title": "axima-rt-temporal-reprojection",
+          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
           "tags": [
-            "Tool"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "title": "axima-rt-temporal-reprojection",
+          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
           "tags": [
-            "Tool"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "title": "axima-rt-temporal-reprojection",
+          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
           "tags": [
-            "Tool"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "title": "axima-rt-temporal-reprojection",
+          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
           "tags": [
-            "Tool"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "title": "axima-rt-temporal-reprojection",
+          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
           "tags": [
-            "Tool"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "title": "axima-rt-temporal-reprojection",
+          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
           "tags": [
-            "Tool"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-EVOLVE",
+      "repo": "axima-rt-single-file-bundler",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "title": "axima-rt-single-file-bundler",
+          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "title": "axima-rt-single-file-bundler",
+          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "title": "axima-rt-single-file-bundler",
+          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "title": "axima-rt-single-file-bundler",
+          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "title": "axima-rt-single-file-bundler",
+          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "title": "axima-rt-single-file-bundler",
+          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-MEM",
+      "repo": "axima-rt-scene-tools",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "title": "axima-rt-scene-tools",
+          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "title": "axima-rt-scene-tools",
+          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "title": "axima-rt-scene-tools",
+          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "title": "axima-rt-scene-tools",
+          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "title": "axima-rt-scene-tools",
+          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "title": "axima-rt-scene-tools",
+          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-WIRE",
+      "repo": "axima-rt-procedural-materials",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "title": "axima-rt-procedural-materials",
+          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "title": "axima-rt-procedural-materials",
+          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "title": "axima-rt-procedural-materials",
+          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "title": "axima-rt-procedural-materials",
+          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "title": "axima-rt-procedural-materials",
+          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "title": "axima-rt-procedural-materials",
+          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-BENCH",
+      "repo": "axima-rt-procedural-geometry",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "title": "axima-rt-procedural-geometry",
+          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "title": "axima-rt-procedural-geometry",
+          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "title": "axima-rt-procedural-geometry",
+          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "title": "axima-rt-procedural-geometry",
+          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "title": "axima-rt-procedural-geometry",
+          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "title": "axima-rt-procedural-geometry",
+          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-GUARD",
+      "repo": "axima-rt-procedural-builders",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "title": "axima-rt-procedural-builders",
+          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "zh-TW": {
-          "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "title": "axima-rt-procedural-builders",
+          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ja": {
-          "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "title": "axima-rt-procedural-builders",
+          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "en": {
-          "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "title": "axima-rt-procedural-builders",
+          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "ko": {
-          "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "title": "axima-rt-procedural-builders",
+          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         },
         "es": {
-          "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "title": "axima-rt-procedural-builders",
+          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
           "tags": [
-            "Python"
+            "JavaScript"
           ]
         }
       }
     },
     {
-      "repo": "Axima-MAP",
+      "repo": "axima-rt-postfx",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "title": "axima-rt-postfx",
+          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
           "tags": [
-            "Python"
+            "WGSL"
           ]
         },
         "zh-TW": {
-          "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "title": "axima-rt-postfx",
+          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
           "tags": [
-            "Python"
+            "WGSL"
           ]
         },
         "ja": {
-          "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "title": "axima-rt-postfx",
+          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
           "tags": [
-            "Python"
+            "WGSL"
           ]
         },
         "en": {
-          "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "title": "axima-rt-postfx",
+          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
           "tags": [
-            "Python"
+            "WGSL"
           ]
         },
         "ko": {
-          "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "title": "axima-rt-postfx",
+          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
           "tags": [
-            "Python"
+            "WGSL"
           ]
         },
         "es": {
-          "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "title": "axima-rt-postfx",
+          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
           "tags": [
-            "Python"
+            "WGSL"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-pathtracer",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-pathtracer",
+          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-pathtracer",
+          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-pathtracer",
+          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-pathtracer",
+          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-pathtracer",
+          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-pathtracer",
+          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "tags": [
+            "WGSL"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-light-cdf",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-light-cdf",
+          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-light-cdf",
+          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-light-cdf",
+          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-light-cdf",
+          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-light-cdf",
+          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-light-cdf",
+          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-ibl-prefilter",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-ibl-prefilter",
+          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-ibl-prefilter",
+          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-ibl-prefilter",
+          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-ibl-prefilter",
+          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-ibl-prefilter",
+          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-ibl-prefilter",
+          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "tags": [
+            "WGSL"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-hybrid-renderer",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-hybrid-renderer",
+          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-hybrid-renderer",
+          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-hybrid-renderer",
+          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-hybrid-renderer",
+          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-hybrid-renderer",
+          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-hybrid-renderer",
+          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "tags": [
+            "WGSL"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-heterogeneous-fog",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-heterogeneous-fog",
+          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-heterogeneous-fog",
+          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-heterogeneous-fog",
+          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-heterogeneous-fog",
+          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-heterogeneous-fog",
+          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-heterogeneous-fog",
+          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "tags": [
+            "WGSL"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-hdri-environment",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-hdri-environment",
+          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-hdri-environment",
+          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-hdri-environment",
+          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-hdri-environment",
+          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-hdri-environment",
+          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-hdri-environment",
+          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-gpu-contract",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-gpu-contract",
+          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-gpu-contract",
+          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-gpu-contract",
+          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-gpu-contract",
+          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-gpu-contract",
+          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-gpu-contract",
+          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-fft-ocean",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-fft-ocean",
+          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-fft-ocean",
+          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-fft-ocean",
+          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-fft-ocean",
+          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-fft-ocean",
+          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-fft-ocean",
+          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-dual-mode-textures",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-dual-mode-textures",
+          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-dual-mode-textures",
+          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-dual-mode-textures",
+          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-dual-mode-textures",
+          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-dual-mode-textures",
+          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-dual-mode-textures",
+          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-catmull-clark",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-catmull-clark",
+          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-catmull-clark",
+          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-catmull-clark",
+          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-catmull-clark",
+          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-catmull-clark",
+          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-catmull-clark",
+          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-bvh",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-bvh",
+          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-bvh",
+          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-bvh",
+          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-bvh",
+          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-bvh",
+          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-bvh",
+          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-blue-noise",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-blue-noise",
+          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-blue-noise",
+          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-blue-noise",
+          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-blue-noise",
+          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-blue-noise",
+          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-blue-noise",
+          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-atrous-denoiser",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-atrous-denoiser",
+          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-atrous-denoiser",
+          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-atrous-denoiser",
+          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-atrous-denoiser",
+          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-atrous-denoiser",
+          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "tags": [
+            "WGSL"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-atrous-denoiser",
+          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "tags": [
+            "WGSL"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-rt-asset-io",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-rt-asset-io",
+          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-rt-asset-io",
+          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "axima-rt-asset-io",
+          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "axima-rt-asset-io",
+          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "axima-rt-asset-io",
+          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "axima-rt-asset-io",
+          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "tags": [
+            "JavaScript"
           ]
         }
       }
@@ -865,6 +1600,398 @@ const DATA = {
           "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
           "tags": [
             "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-spec",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-spec",
+          "desc": "跨语言规格书 — 纯文档零代码，定义 Axima 系列的行为契约",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-spec",
+          "desc": "跨語言規格書 — 純文件零程式碼，定義 Axima 系列的行為契約",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-spec",
+          "desc": "クロス言語仕様書 — ドキュメントのみ・コードなし、Axima シリーズの動作契約を定義",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-spec",
+          "desc": "Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-spec",
+          "desc": "Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-spec",
+          "desc": "Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series",
+          "tags": [
+            "Tool"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-bench",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-bench",
+          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-bench",
+          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-bench",
+          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-bench",
+          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-bench",
+          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-bench",
+          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-guard",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-guard",
+          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-guard",
+          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-guard",
+          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-guard",
+          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-guard",
+          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-guard",
+          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-map",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-map",
+          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-map",
+          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-map",
+          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-map",
+          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-map",
+          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-map",
+          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-evolve",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-evolve",
+          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-evolve",
+          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-evolve",
+          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-evolve",
+          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-evolve",
+          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-evolve",
+          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-kit",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-kit",
+          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-kit",
+          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-kit",
+          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-kit",
+          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-kit",
+          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-kit",
+          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-mem",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-mem",
+          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-mem",
+          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-mem",
+          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-mem",
+          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-mem",
+          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-mem",
+          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "axima-agent-wire",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "axima-agent-wire",
+          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "axima-agent-wire",
+          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "axima-agent-wire",
+          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "axima-agent-wire",
+          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "axima-agent-wire",
+          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "axima-agent-wire",
+          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "tags": [
+            "Python"
           ]
         }
       }
@@ -2169,6 +3296,447 @@ const DATA = {
       "github": "https://github.com/alanchan-io/TopMostPin",
       "detail": "detail.html?id=TopMostPin",
       "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
+    },
+    {
+      "repo": "Axima-Flux",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-Flux",
+          "desc": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为81.6%。",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-Flux",
+          "desc": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留81.6%細節 (9330原子)。",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-Flux",
+          "desc": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データで81.6%の詳細保持率 (9330 atoms)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-Flux",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-Flux",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-Flux",
+          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-KIT",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-KIT",
+          "desc": "Axima-KIT",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-SPEC",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ja": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "en": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ko": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "es": {
+          "title": "Axima-SPEC",
+          "desc": "Axima-SPEC",
+          "tags": [
+            "Tool"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-EVOLVE",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-EVOLVE",
+          "desc": "Axima-EVOLVE",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-MEM",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-MEM",
+          "desc": "Axima-MEM",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-WIRE",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-WIRE",
+          "desc": "Axima-WIRE",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-BENCH",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-BENCH",
+          "desc": "Axima-BENCH",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-GUARD",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-GUARD",
+          "desc": "Axima-GUARD",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-MAP",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "Axima-MAP",
+          "desc": "Axima-MAP",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
     },
     {
       "repo": "context-compress",
