@@ -331,50 +331,99 @@ const DATA = {
   ],
   "projects": [
     {
-      "repo": "Axima",
+      "repo": "phone-mic-cam-share",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
-            "Tool"
+            "Python"
           ]
         },
         "zh-TW": {
-          "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
-            "Tool"
+            "Python"
           ]
         },
         "ja": {
-          "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
-            "Tool"
+            "Python"
           ]
         },
         "en": {
-          "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
-            "Tool"
+            "Python"
           ]
         },
         "ko": {
-          "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
-            "Tool"
+            "Python"
           ]
         },
         "es": {
-          "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
-            "Tool"
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "easy-tools",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
           ]
         }
       }
@@ -424,104 +473,6 @@ const DATA = {
           "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
           "tags": [
             "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "Axima-RT",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "Axima-DOCS",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "zh-TW": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "ja": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "en": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "ko": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "es": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
           ]
         }
       }
@@ -1826,6 +1777,153 @@ const DATA = {
       "github": "https://github.com/alanchan-io/TopMostPin",
       "detail": "detail.html?id=TopMostPin",
       "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
+    },
+    {
+      "repo": "Axima",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ja": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "en": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "ko": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        },
+        "es": {
+          "title": "Axima",
+          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "tags": [
+            "Tool"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-RT",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "Axima-RT",
+          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Axima-DOCS",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima-DOCS",
+          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
+          "tags": [
+            "HTML"
+          ]
+        },
+        "zh-TW": {
+          "title": "Axima-DOCS",
+          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
+          "tags": [
+            "HTML"
+          ]
+        },
+        "ja": {
+          "title": "Axima-DOCS",
+          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
+          "tags": [
+            "HTML"
+          ]
+        },
+        "en": {
+          "title": "Axima-DOCS",
+          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
+          "tags": [
+            "HTML"
+          ]
+        },
+        "ko": {
+          "title": "Axima-DOCS",
+          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
+          "tags": [
+            "HTML"
+          ]
+        },
+        "es": {
+          "title": "Axima-DOCS",
+          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
+          "tags": [
+            "HTML"
+          ]
+        }
+      }
     },
     {
       "repo": "axima-agent-flux",
