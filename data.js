@@ -331,6 +331,55 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "alanchan-io.github.io",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
       "repo": "phone-mic-cam-share",
       "tag": "",
       "file": "",
@@ -424,55 +473,6 @@ const DATA = {
           "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "alanchan-io.github.io",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
           ]
         }
       }
