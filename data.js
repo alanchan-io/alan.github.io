@@ -380,6 +380,55 @@ const DATA = {
       }
     },
     {
+      "repo": "LogLens",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "phone-mic-cam-share",
       "tag": "",
       "file": "",
