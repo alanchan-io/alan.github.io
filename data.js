@@ -331,6 +331,55 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "RefShelf",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "SafeShot",
       "tag": "",
       "file": "",
