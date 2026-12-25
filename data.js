@@ -331,53 +331,126 @@ const DATA = {
   ],
   "projects": [
     {
-      "repo": "alanchan-io.github.io",
-      "tag": "",
-      "file": "",
+      "repo": "Toolbox",
+      "tag": "exe",
+      "file": "Toolbox-Setup-1.0.6.exe",
       "i18n": {
         "zh-CN": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "title": "Toolbox",
+          "desc": "一个多功能的实用工具箱集合，把常用小工具集中在一个地方，方便随时取用。",
           "tags": [
-            "JavaScript"
+            "JavaScript",
+            "工具箱"
           ]
         },
         "zh-TW": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "title": "Toolbox",
+          "desc": "一個多功能的實用工具箱集合，把常用小工具集中在一個地方，方便隨時取用。",
           "tags": [
-            "JavaScript"
+            "JavaScript",
+            "工具箱"
           ]
         },
         "ja": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "title": "Toolbox",
+          "desc": "便利なツールをまとめたマルチユーティリティボックス。よく使う小物を一か所に集めて、いつでもすぐに使えます。",
           "tags": [
-            "JavaScript"
+            "JavaScript",
+            "ツールボックス"
           ]
         },
         "en": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "title": "Toolbox",
+          "desc": "A versatile toolbox that gathers everyday utilities in one place so they're always at hand.",
           "tags": [
-            "JavaScript"
+            "JavaScript",
+            "Toolbox"
           ]
         },
         "ko": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "title": "Toolbox",
+          "desc": "다양한 유틸리티를 모아둔 실용적인 도구 상자. 자주 쓰는 도구를 한곳에 모아 언제든 꺼내 쓸 수 있습니다.",
           "tags": [
-            "JavaScript"
+            "JavaScript",
+            "도구 상자"
           ]
         },
         "es": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "title": "Toolbox",
+          "desc": "Una caja de herramientas versátil que reúne utilidades cotidianas en un solo lugar para tenerlas siempre a mano.",
           "tags": [
-            "JavaScript"
+            "JavaScript",
+            "Caja de herramientas"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/Toolbox",
+      "detail": "detail.html?id=Toolbox",
+      "download": "https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
+    },
+    {
+      "repo": "File-Transfer",
+      "tag": "windows",
+      "file": "LANQuickShare-ZH-Portable.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "区网快传 File Transfer",
+          "desc": "同一 Wi-Fi 下电脑间传文字与任意文件，免登录、免云端。手机浏览器打开网址即可上传和接收，内置 UDP 搜索、手动 IP、拖放传档与记录。",
+          "tags": [
+            "Python",
+            "局域网",
+            "文件传输"
+          ]
+        },
+        "zh-TW": {
+          "title": "區網快傳 File Transfer",
+          "desc": "同一 Wi-Fi 下電腦間傳文字與任意檔案，免登入、免雲端。手機瀏覽器開啟網址即可上傳和接收，內建 UDP 搜尋、手動 IP、拖放傳檔與記錄。",
+          "tags": [
+            "Python",
+            "區域網路",
+            "檔案傳輸"
+          ]
+        },
+        "ja": {
+          "title": "LAN Quick Share",
+          "desc": "同じ Wi-Fi 内で PC 間がテキストや任意のファイルを送受信できるツール。ログインもクラウドも不要。スマホのブラウザで URL を開くだけでアップロード・受信が可能。UDP 検索、手動 IP、ドラッグ＆ドロップ転送、履歴を内蔵。",
+          "tags": [
+            "Python",
+            "ローカルネットワーク",
+            "ファイル転送"
+          ]
+        },
+        "en": {
+          "title": "LAN Quick Share",
+          "desc": "Send text and any files between PCs on the same Wi-Fi — no login, no cloud. Open the URL in a phone browser to upload or receive. Includes UDP discovery, manual IP, drag-and-drop transfers and history.",
+          "tags": [
+            "Python",
+            "LAN",
+            "File transfer"
+          ]
+        },
+        "ko": {
+          "title": "区网快传 File Transfer",
+          "desc": "같은 Wi-Fi에서 PC 간에 글자와 파일을 주고받습니다. 로그인도 클라우드도 필요 없습니다. 모바일 브라우저로 주소를 열어 업로드·수신할 수 있고, UDP 검색·수동 IP·드래그 앤 드롭·기록 기능을 갖췄습니다.",
+          "tags": [
+            "Python",
+            "근거리 통신망",
+            "파일 전송"
+          ]
+        },
+        "es": {
+          "title": "LAN Quick Share",
+          "desc": "Envía texto y archivos entre PCs en la misma Wi-Fi, sin inicio de sesión ni nube. Abre la URL en el móvil para subir o recibir. Incluye descubrimiento UDP, IP manual, arrastrar y soltar e historial.",
+          "tags": [
+            "Python",
+            "LAN",
+            "Transferencia de archivos"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/File-Transfer",
+      "detail": "detail.html?id=File-Transfer",
+      "download": "https://github.com/alanchan-io/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
     },
     {
       "repo": "Note-app",
@@ -442,6 +515,296 @@ const DATA = {
       "github": "https://github.com/alanchan-io/Note-app",
       "detail": "detail.html?id=Note-app",
       "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
+    },
+    {
+      "repo": "Password-Generator",
+      "tag": "windows",
+      "file": "Secure-Password-Generator-Portable-ZH.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "密码生成器 Password Generator",
+          "desc": "纯本地运行的密码生成器、强度分析器与本地密码库，中英文界面一键切换，数据完全不上传，提供便携版与安装版。",
+          "tags": [
+            "TypeScript",
+            "密码",
+            "离线"
+          ]
+        },
+        "zh-TW": {
+          "title": "密碼產生器 Password Generator",
+          "desc": "純本機執行的密碼產生器、強度分析器與本機密碼庫，中英文介面一鍵切換，資料完全不上傳，提供可攜版與安裝版。",
+          "tags": [
+            "TypeScript",
+            "密碼",
+            "離線"
+          ]
+        },
+        "ja": {
+          "title": "パスワードジェネレーター",
+          "desc": "完全ローカルで動作するパスワードジェネレーター、強度分析ツール、ローカル保管庫。日英中のインターフェースを切り替え可能で、データは一切アップロードされません。ポータブル版とインストール版を用意。",
+          "tags": [
+            "TypeScript",
+            "パスワード",
+            "オフライン"
+          ]
+        },
+        "en": {
+          "title": "Password Generator",
+          "desc": "A fully offline password generator, strength analyzer and local vault. Switch between Chinese, English and Japanese interfaces. Nothing is uploaded. Portable and installer builds available.",
+          "tags": [
+            "TypeScript",
+            "Password",
+            "Offline"
+          ]
+        },
+        "ko": {
+          "title": "비밀번호 생성기",
+          "desc": "완전히 로컬에서 실행되는 비밀번호 생성기·강도 분석기·로컬 금고. 한국어·영어·중국어 인터페이스를 전환할 수 있고, 데이터는 전혀 업로드되지 않습니다. 포터블 버전과 설치 버전을 제공합니다.",
+          "tags": [
+            "TypeScript",
+            "비밀번호",
+            "오프라인"
+          ]
+        },
+        "es": {
+          "title": "Generador de contraseñas",
+          "desc": "Un generador de contraseñas, analizador de fuerza y bóveda local que funciona completamente sin conexión. Cambia entre chino, inglés, japonés, coreano y español. Nada se sube. Incluye versión portable e instalador.",
+          "tags": [
+            "TypeScript",
+            "Contraseña",
+            "Sin conexión"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/Password-Generator",
+      "detail": "detail.html?id=Password-Generator",
+      "download": "https://github.com/alanchan-io/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
+    },
+    {
+      "repo": "TopMostPin",
+      "tag": "window",
+      "file": "TopMostPin.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "TopMostPin",
+          "desc": "Windows 托盘小工具：Ctrl+Alt+L 一键把指定窗口锁定置顶，并带高亮边框。",
+          "tags": [
+            "C#",
+            "Windows",
+            "效率"
+          ]
+        },
+        "zh-TW": {
+          "title": "TopMostPin",
+          "desc": "Windows 托盤小工具：Ctrl+Alt+L 一鍵把指定視窗鎖定置頂，並帶高亮框線。",
+          "tags": [
+            "C#",
+            "Windows",
+            "效率"
+          ]
+        },
+        "ja": {
+          "title": "TopMostPin",
+          "desc": "Windows トレイユーティリティ。Ctrl+Alt+L で指定ウィンドウを最前面に固定し、ハイライト枠を表示します。",
+          "tags": [
+            "C#",
+            "Windows",
+            "生産性"
+          ]
+        },
+        "en": {
+          "title": "TopMostPin",
+          "desc": "A Windows tray utility: press Ctrl+Alt+L to pin a chosen window on top, with a highlighted border.",
+          "tags": [
+            "C#",
+            "Windows",
+            "Productivity"
+          ]
+        },
+        "ko": {
+          "title": "TopMostPin",
+          "desc": "Windows 트레이 유틸리티: Ctrl+Alt+L로 지정한 창을 한 번에 맨 위에 고정하고 강조 테두리를 표시합니다.",
+          "tags": [
+            "C#",
+            "Windows",
+            "생산성"
+          ]
+        },
+        "es": {
+          "title": "TopMostPin",
+          "desc": "Una utilidad de bandeja para Windows: pulsa Ctrl+Alt+L para fijar una ventana elegida en primer plano, con un borde resaltado.",
+          "tags": [
+            "C#",
+            "Windows",
+            "Productividad"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/TopMostPin",
+      "detail": "detail.html?id=TopMostPin",
+      "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
+    },
+    {
+      "repo": "CoreFactory",
+      "tag": "v0.4.0",
+      "file": "CoreFactory2D.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "星核工厂：无尽深空",
+          "desc": "2D 俯视角异星自动化工厂 × 虫潮生存游戏。采矿、传送带物流、熔炼组装、电力网与逻辑电路，建造自动运转的工厂；定时虫潮来袭时用炮塔防守，向五颗星球与无尽深空扩张。",
+          "tags": [
+            "C#",
+            "自动化",
+            "生存"
+          ]
+        },
+        "zh-TW": {
+          "title": "星核工廠：無盡深空",
+          "desc": "2D 俯視角異星自動化工廠 × 蟲潮生存遊戲。採礦、輸送帶物流、冶煉組裝、電力網與邏輯電路，建造自動運轉的工廠；定時蟲潮來襲時用砲塔防守，向五顆星球與無盡深空擴張。",
+          "tags": [
+            "C#",
+            "自動化",
+            "生存"
+          ]
+        },
+        "ja": {
+          "title": "コアファクトリー：無限の深宇宙",
+          "desc": "2D 見下ろし型の異星自動化ファクトリー × 虫潮サバイバルゲーム。採掘、ベルト輸送、製錬・組み立て、電力網と論理回路で自動工場を築き、定期的な虫の襲来はタレットで防ぎながら五つの惑星へ拡大する。",
+          "tags": [
+            "C#",
+            "自動化",
+            "サバイバル"
+          ]
+        },
+        "en": {
+          "title": "Core Factory: Infinite Horizon",
+          "desc": "A top-down 2D alien automation factory × bug-swarm survival game. Mine ore, build conveyor logistics, smelting and assembly lines, power grids and logic circuits, then defend your empire against timed bug waves across five planets.",
+          "tags": [
+            "C#",
+            "Automation",
+            "Survival"
+          ]
+        },
+        "ko": {
+          "title": "Core Factory: 무한 심우주",
+          "desc": "2D 탑다운 외계 자동화 공장 × 벌레 떼 생존 게임. 채굴, 컨베이어 물류, 제련·조립, 전력망과 논리 회로로 자동 공장을 만들고, 주기적인 벌레 습격을 포탑으로 방어하며 다섯 행성과 무한 심우주로 확장합니다.",
+          "tags": [
+            "C#",
+            "자동화",
+            "생존"
+          ]
+        },
+        "es": {
+          "title": "Core Factory: Infinite Horizon",
+          "desc": "Una fábrica alienígena automatizada × supervivencia de enjambres, en vista cenital 2D. Mina mineral, construye cintas transportadoras, fundición y ensamblaje, redes eléctricas y circuitos lógicos, y defiende tu imperio de oleadas de insectos en cinco planetas.",
+          "tags": [
+            "C#",
+            "Automatización",
+            "Supervivencia"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/CoreFactory",
+      "detail": "detail.html?id=CoreFactory",
+      "download": "https://github.com/alanchan-io/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
+    },
+    {
+      "repo": "CustomTrigger",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "CustomTrigger",
+          "desc": "构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。",
+          "tags": [
+            "C#"
+          ]
+        },
+        "zh-TW": {
+          "title": "CustomTrigger",
+          "desc": "建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ja": {
+          "title": "CustomTrigger",
+          "desc": "ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。",
+          "tags": [
+            "C#"
+          ]
+        },
+        "en": {
+          "title": "CustomTrigger",
+          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ko": {
+          "title": "CustomTrigger",
+          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "tags": [
+            "C#"
+          ]
+        },
+        "es": {
+          "title": "CustomTrigger",
+          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "tags": [
+            "C#"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "alanchan-io.github.io",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
     },
     {
       "repo": "PaperMill",
@@ -1062,64 +1425,6 @@ const DATA = {
       }
     },
     {
-      "repo": "Toolbox",
-      "tag": "exe",
-      "file": "Toolbox-Setup-1.0.6.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "Toolbox",
-          "desc": "一个多功能的实用工具箱集合，把常用小工具集中在一个地方，方便随时取用。",
-          "tags": [
-            "JavaScript",
-            "工具箱"
-          ]
-        },
-        "zh-TW": {
-          "title": "Toolbox",
-          "desc": "一個多功能的實用工具箱集合，把常用小工具集中在一個地方，方便隨時取用。",
-          "tags": [
-            "JavaScript",
-            "工具箱"
-          ]
-        },
-        "ja": {
-          "title": "Toolbox",
-          "desc": "便利なツールをまとめたマルチユーティリティボックス。よく使う小物を一か所に集めて、いつでもすぐに使えます。",
-          "tags": [
-            "JavaScript",
-            "ツールボックス"
-          ]
-        },
-        "en": {
-          "title": "Toolbox",
-          "desc": "A versatile toolbox that gathers everyday utilities in one place so they're always at hand.",
-          "tags": [
-            "JavaScript",
-            "Toolbox"
-          ]
-        },
-        "ko": {
-          "title": "Toolbox",
-          "desc": "다양한 유틸리티를 모아둔 실용적인 도구 상자. 자주 쓰는 도구를 한곳에 모아 언제든 꺼내 쓸 수 있습니다.",
-          "tags": [
-            "JavaScript",
-            "도구 상자"
-          ]
-        },
-        "es": {
-          "title": "Toolbox",
-          "desc": "Una caja de herramientas versátil que reúne utilidades cotidianas en un solo lugar para tenerlas siempre a mano.",
-          "tags": [
-            "JavaScript",
-            "Caja de herramientas"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/Toolbox",
-      "detail": "detail.html?id=Toolbox",
-      "download": "https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
-    },
-    {
       "repo": "PixelPet",
       "tag": "v1.0.0",
       "file": "PixelPet-zh-CN.exe",
@@ -1182,70 +1487,6 @@ const DATA = {
       "github": "https://github.com/alanchan-io/PixelPet",
       "detail": "detail.html?id=PixelPet",
       "download": "https://github.com/alanchan-io/PixelPet/releases/download/v1.0.0/PixelPet-zh-CN.exe"
-    },
-    {
-      "repo": "Password-Generator",
-      "tag": "windows",
-      "file": "Secure-Password-Generator-Portable-ZH.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "密码生成器 Password Generator",
-          "desc": "纯本地运行的密码生成器、强度分析器与本地密码库，中英文界面一键切换，数据完全不上传，提供便携版与安装版。",
-          "tags": [
-            "TypeScript",
-            "密码",
-            "离线"
-          ]
-        },
-        "zh-TW": {
-          "title": "密碼產生器 Password Generator",
-          "desc": "純本機執行的密碼產生器、強度分析器與本機密碼庫，中英文介面一鍵切換，資料完全不上傳，提供可攜版與安裝版。",
-          "tags": [
-            "TypeScript",
-            "密碼",
-            "離線"
-          ]
-        },
-        "ja": {
-          "title": "パスワードジェネレーター",
-          "desc": "完全ローカルで動作するパスワードジェネレーター、強度分析ツール、ローカル保管庫。日英中のインターフェースを切り替え可能で、データは一切アップロードされません。ポータブル版とインストール版を用意。",
-          "tags": [
-            "TypeScript",
-            "パスワード",
-            "オフライン"
-          ]
-        },
-        "en": {
-          "title": "Password Generator",
-          "desc": "A fully offline password generator, strength analyzer and local vault. Switch between Chinese, English and Japanese interfaces. Nothing is uploaded. Portable and installer builds available.",
-          "tags": [
-            "TypeScript",
-            "Password",
-            "Offline"
-          ]
-        },
-        "ko": {
-          "title": "비밀번호 생성기",
-          "desc": "완전히 로컬에서 실행되는 비밀번호 생성기·강도 분석기·로컬 금고. 한국어·영어·중국어 인터페이스를 전환할 수 있고, 데이터는 전혀 업로드되지 않습니다. 포터블 버전과 설치 버전을 제공합니다.",
-          "tags": [
-            "TypeScript",
-            "비밀번호",
-            "오프라인"
-          ]
-        },
-        "es": {
-          "title": "Generador de contraseñas",
-          "desc": "Un generador de contraseñas, analizador de fuerza y bóveda local que funciona completamente sin conexión. Cambia entre chino, inglés, japonés, coreano y español. Nada se sube. Incluye versión portable e instalador.",
-          "tags": [
-            "TypeScript",
-            "Contraseña",
-            "Sin conexión"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/Password-Generator",
-      "detail": "detail.html?id=Password-Generator",
-      "download": "https://github.com/alanchan-io/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
     },
     {
       "repo": "ModelWorkbench",
@@ -1501,119 +1742,6 @@ const DATA = {
         "es": {
           "title": "FileBox",
           "desc": "FileBox",
-          "tags": [
-            "C#"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "File-Transfer",
-      "tag": "windows",
-      "file": "LANQuickShare-ZH-Portable.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "区网快传 File Transfer",
-          "desc": "同一 Wi-Fi 下电脑间传文字与任意文件，免登录、免云端。手机浏览器打开网址即可上传和接收，内置 UDP 搜索、手动 IP、拖放传档与记录。",
-          "tags": [
-            "Python",
-            "局域网",
-            "文件传输"
-          ]
-        },
-        "zh-TW": {
-          "title": "區網快傳 File Transfer",
-          "desc": "同一 Wi-Fi 下電腦間傳文字與任意檔案，免登入、免雲端。手機瀏覽器開啟網址即可上傳和接收，內建 UDP 搜尋、手動 IP、拖放傳檔與記錄。",
-          "tags": [
-            "Python",
-            "區域網路",
-            "檔案傳輸"
-          ]
-        },
-        "ja": {
-          "title": "LAN Quick Share",
-          "desc": "同じ Wi-Fi 内で PC 間がテキストや任意のファイルを送受信できるツール。ログインもクラウドも不要。スマホのブラウザで URL を開くだけでアップロード・受信が可能。UDP 検索、手動 IP、ドラッグ＆ドロップ転送、履歴を内蔵。",
-          "tags": [
-            "Python",
-            "ローカルネットワーク",
-            "ファイル転送"
-          ]
-        },
-        "en": {
-          "title": "LAN Quick Share",
-          "desc": "Send text and any files between PCs on the same Wi-Fi — no login, no cloud. Open the URL in a phone browser to upload or receive. Includes UDP discovery, manual IP, drag-and-drop transfers and history.",
-          "tags": [
-            "Python",
-            "LAN",
-            "File transfer"
-          ]
-        },
-        "ko": {
-          "title": "区网快传 File Transfer",
-          "desc": "같은 Wi-Fi에서 PC 간에 글자와 파일을 주고받습니다. 로그인도 클라우드도 필요 없습니다. 모바일 브라우저로 주소를 열어 업로드·수신할 수 있고, UDP 검색·수동 IP·드래그 앤 드롭·기록 기능을 갖췄습니다.",
-          "tags": [
-            "Python",
-            "근거리 통신망",
-            "파일 전송"
-          ]
-        },
-        "es": {
-          "title": "LAN Quick Share",
-          "desc": "Envía texto y archivos entre PCs en la misma Wi-Fi, sin inicio de sesión ni nube. Abre la URL en el móvil para subir o recibir. Incluye descubrimiento UDP, IP manual, arrastrar y soltar e historial.",
-          "tags": [
-            "Python",
-            "LAN",
-            "Transferencia de archivos"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/File-Transfer",
-      "detail": "detail.html?id=File-Transfer",
-      "download": "https://github.com/alanchan-io/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
-    },
-    {
-      "repo": "CustomTrigger",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "CustomTrigger",
-          "desc": "构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。",
-          "tags": [
-            "C#"
-          ]
-        },
-        "zh-TW": {
-          "title": "CustomTrigger",
-          "desc": "建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ja": {
-          "title": "CustomTrigger",
-          "desc": "ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。",
-          "tags": [
-            "C#"
-          ]
-        },
-        "en": {
-          "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ko": {
-          "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
-          "tags": [
-            "C#"
-          ]
-        },
-        "es": {
-          "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
           "tags": [
             "C#"
           ]
@@ -1894,134 +2022,6 @@ const DATA = {
           ]
         }
       }
-    },
-    {
-      "repo": "CoreFactory",
-      "tag": "v0.4.0",
-      "file": "CoreFactory2D.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "星核工厂：无尽深空",
-          "desc": "2D 俯视角异星自动化工厂 × 虫潮生存游戏。采矿、传送带物流、熔炼组装、电力网与逻辑电路，建造自动运转的工厂；定时虫潮来袭时用炮塔防守，向五颗星球与无尽深空扩张。",
-          "tags": [
-            "C#",
-            "自动化",
-            "生存"
-          ]
-        },
-        "zh-TW": {
-          "title": "星核工廠：無盡深空",
-          "desc": "2D 俯視角異星自動化工廠 × 蟲潮生存遊戲。採礦、輸送帶物流、冶煉組裝、電力網與邏輯電路，建造自動運轉的工廠；定時蟲潮來襲時用砲塔防守，向五顆星球與無盡深空擴張。",
-          "tags": [
-            "C#",
-            "自動化",
-            "生存"
-          ]
-        },
-        "ja": {
-          "title": "コアファクトリー：無限の深宇宙",
-          "desc": "2D 見下ろし型の異星自動化ファクトリー × 虫潮サバイバルゲーム。採掘、ベルト輸送、製錬・組み立て、電力網と論理回路で自動工場を築き、定期的な虫の襲来はタレットで防ぎながら五つの惑星へ拡大する。",
-          "tags": [
-            "C#",
-            "自動化",
-            "サバイバル"
-          ]
-        },
-        "en": {
-          "title": "Core Factory: Infinite Horizon",
-          "desc": "A top-down 2D alien automation factory × bug-swarm survival game. Mine ore, build conveyor logistics, smelting and assembly lines, power grids and logic circuits, then defend your empire against timed bug waves across five planets.",
-          "tags": [
-            "C#",
-            "Automation",
-            "Survival"
-          ]
-        },
-        "ko": {
-          "title": "Core Factory: 무한 심우주",
-          "desc": "2D 탑다운 외계 자동화 공장 × 벌레 떼 생존 게임. 채굴, 컨베이어 물류, 제련·조립, 전력망과 논리 회로로 자동 공장을 만들고, 주기적인 벌레 습격을 포탑으로 방어하며 다섯 행성과 무한 심우주로 확장합니다.",
-          "tags": [
-            "C#",
-            "자동화",
-            "생존"
-          ]
-        },
-        "es": {
-          "title": "Core Factory: Infinite Horizon",
-          "desc": "Una fábrica alienígena automatizada × supervivencia de enjambres, en vista cenital 2D. Mina mineral, construye cintas transportadoras, fundición y ensamblaje, redes eléctricas y circuitos lógicos, y defiende tu imperio de oleadas de insectos en cinco planetas.",
-          "tags": [
-            "C#",
-            "Automatización",
-            "Supervivencia"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/CoreFactory",
-      "detail": "detail.html?id=CoreFactory",
-      "download": "https://github.com/alanchan-io/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
-    },
-    {
-      "repo": "TopMostPin",
-      "tag": "window",
-      "file": "TopMostPin.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "TopMostPin",
-          "desc": "Windows 托盘小工具：Ctrl+Alt+L 一键把指定窗口锁定置顶，并带高亮边框。",
-          "tags": [
-            "C#",
-            "Windows",
-            "效率"
-          ]
-        },
-        "zh-TW": {
-          "title": "TopMostPin",
-          "desc": "Windows 托盤小工具：Ctrl+Alt+L 一鍵把指定視窗鎖定置頂，並帶高亮框線。",
-          "tags": [
-            "C#",
-            "Windows",
-            "效率"
-          ]
-        },
-        "ja": {
-          "title": "TopMostPin",
-          "desc": "Windows トレイユーティリティ。Ctrl+Alt+L で指定ウィンドウを最前面に固定し、ハイライト枠を表示します。",
-          "tags": [
-            "C#",
-            "Windows",
-            "生産性"
-          ]
-        },
-        "en": {
-          "title": "TopMostPin",
-          "desc": "A Windows tray utility: press Ctrl+Alt+L to pin a chosen window on top, with a highlighted border.",
-          "tags": [
-            "C#",
-            "Windows",
-            "Productivity"
-          ]
-        },
-        "ko": {
-          "title": "TopMostPin",
-          "desc": "Windows 트레이 유틸리티: Ctrl+Alt+L로 지정한 창을 한 번에 맨 위에 고정하고 강조 테두리를 표시합니다.",
-          "tags": [
-            "C#",
-            "Windows",
-            "생산성"
-          ]
-        },
-        "es": {
-          "title": "TopMostPin",
-          "desc": "Una utilidad de bandeja para Windows: pulsa Ctrl+Alt+L para fijar una ventana elegida en primer plano, con un borde resaltado.",
-          "tags": [
-            "C#",
-            "Windows",
-            "Productividad"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/TopMostPin",
-      "detail": "detail.html?id=TopMostPin",
-      "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
     }
   ],
   "articles": []
