@@ -331,6 +331,217 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "alanchan-io.github.io",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Note-app",
+      "tag": "Windows",
+      "file": "NoteApp-V1.0.0.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "Note App",
+          "desc": "极简的本地优先桌面笔记应用，支持标准化文件命名、内置回收站，并提供可携带的 Windows 版本。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "笔记"
+          ]
+        },
+        "zh-TW": {
+          "title": "Note App",
+          "desc": "極簡的本地優先桌面筆記應用程式，支援標準化檔案命名、內建回收桶，並提供可攜式 Windows 版本。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "筆記"
+          ]
+        },
+        "ja": {
+          "title": "Note App",
+          "desc": "ミニマルなローカルファーストのデスクトップメモアプリ。ファイル名の標準化、ゴミ箱機能を内蔵し、ポータブル版の Windows ビルドも提供。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "メモ"
+          ]
+        },
+        "en": {
+          "title": "Note App",
+          "desc": "A minimalist local-first desktop note app with standardized file naming and a built-in trash bin. A portable Windows build is available.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "Notes"
+          ]
+        },
+        "ko": {
+          "title": "Note App",
+          "desc": "미니멀한 로컬 우선 데스크톱 메모 앱. 파일 이름 표준화, 휴지통 기능을 내장하고 포터블 Windows 버전을 제공합니다.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "메모"
+          ]
+        },
+        "es": {
+          "title": "Note App",
+          "desc": "Una aplicación de notas de escritorio minimalista y local-first con nombres de archivo estandarizados y papelera integrada. Hay una versión portable para Windows.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "Notas"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/Note-app",
+      "detail": "detail.html?id=Note-app",
+      "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
+    },
+    {
+      "repo": "PaperMill",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "authored",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "RefShelf",
       "tag": "",
       "file": "",
@@ -424,55 +635,6 @@ const DATA = {
           "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
           "tags": [
             "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "alanchan-io.github.io",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
           ]
         }
       }
@@ -1084,70 +1246,6 @@ const DATA = {
       "github": "https://github.com/alanchan-io/Password-Generator",
       "detail": "detail.html?id=Password-Generator",
       "download": "https://github.com/alanchan-io/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
-    },
-    {
-      "repo": "Note-app",
-      "tag": "Windows",
-      "file": "NoteApp-V1.0.0.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "Note App",
-          "desc": "极简的本地优先桌面笔记应用，支持标准化文件命名、内置回收站，并提供可携带的 Windows 版本。",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "笔记"
-          ]
-        },
-        "zh-TW": {
-          "title": "Note App",
-          "desc": "極簡的本地優先桌面筆記應用程式，支援標準化檔案命名、內建回收桶，並提供可攜式 Windows 版本。",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "筆記"
-          ]
-        },
-        "ja": {
-          "title": "Note App",
-          "desc": "ミニマルなローカルファーストのデスクトップメモアプリ。ファイル名の標準化、ゴミ箱機能を内蔵し、ポータブル版の Windows ビルドも提供。",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "メモ"
-          ]
-        },
-        "en": {
-          "title": "Note App",
-          "desc": "A minimalist local-first desktop note app with standardized file naming and a built-in trash bin. A portable Windows build is available.",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "Notes"
-          ]
-        },
-        "ko": {
-          "title": "Note App",
-          "desc": "미니멀한 로컬 우선 데스크톱 메모 앱. 파일 이름 표준화, 휴지통 기능을 내장하고 포터블 Windows 버전을 제공합니다.",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "메모"
-          ]
-        },
-        "es": {
-          "title": "Note App",
-          "desc": "Una aplicación de notas de escritorio minimalista y local-first con nombres de archivo estandarizados y papelera integrada. Hay una versión portable para Windows.",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "Notas"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/Note-app",
-      "detail": "detail.html?id=Note-app",
-      "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
     },
     {
       "repo": "ModelWorkbench",
