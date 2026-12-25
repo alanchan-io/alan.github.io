@@ -121,6 +121,11 @@ def main():
         })
 
     pushed = {r["name"].lower(): r.get("pushed_at") or "" for r in repos}
+    # 清理已不存在或已改名的旧仓库条目（例如账号改名前的 profile 仓库）
+    stale = [p["repo"] for p in data["projects"] if p["repo"].lower() not in pushed]
+    if stale:
+        data["projects"] = [p for p in data["projects"] if p["repo"].lower() in pushed]
+        print("移除已不存在的项目：" + ", ".join(stale))
     data["projects"].sort(key=lambda p: pushed.get(p["repo"].lower(), p.get("pushed_at", "")), reverse=True)
 
     before = len(existing)
