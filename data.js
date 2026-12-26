@@ -331,6 +331,104 @@ const DATA = {
   ],
   "projects": [
     {
+      "repo": "bitstudy",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "bitstudy",
+          "desc": "位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。",
+          "tags": [
+            "Astro"
+          ]
+        },
+        "zh-TW": {
+          "title": "bitstudy",
+          "desc": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
+          "tags": [
+            "Astro"
+          ]
+        },
+        "ja": {
+          "title": "bitstudy",
+          "desc": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
+          "tags": [
+            "Astro"
+          ]
+        },
+        "en": {
+          "title": "bitstudy",
+          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
+          "tags": [
+            "Astro"
+          ]
+        },
+        "ko": {
+          "title": "bitstudy",
+          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
+          "tags": [
+            "Astro"
+          ]
+        },
+        "es": {
+          "title": "bitstudy",
+          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
+          "tags": [
+            "Astro"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "alanchan-io.github.io",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "zh-TW": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ja": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "en": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "ko": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        },
+        "es": {
+          "title": "alanchan-io.github.io",
+          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
+          "tags": [
+            "JavaScript"
+          ]
+        }
+      }
+    },
+    {
       "repo": "Toolbox",
       "tag": "exe",
       "file": "Toolbox-Setup-1.0.6.exe",
@@ -758,55 +856,6 @@ const DATA = {
       }
     },
     {
-      "repo": "alanchan-io.github.io",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "alanchan-io.github.io",
-          "desc": "Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT)",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
       "repo": "PaperMill",
       "tag": "",
       "file": "",
@@ -1145,55 +1194,6 @@ const DATA = {
           "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "bitstudy",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "bitstudy",
-          "desc": "位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "zh-TW": {
-          "title": "bitstudy",
-          "desc": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "ja": {
-          "title": "bitstudy",
-          "desc": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "en": {
-          "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "ko": {
-          "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "es": {
-          "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-          "tags": [
-            "Astro"
           ]
         }
       }
