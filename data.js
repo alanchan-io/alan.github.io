@@ -331,50 +331,50 @@ const DATA = {
   ],
   "projects": [
     {
-      "repo": "WireDock",
+      "repo": "bitstudy",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "WireDock",
-          "desc": "WireDock",
+          "title": "bitstudy",
+          "desc": "位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。",
           "tags": [
-            "Python"
+            "Astro"
           ]
         },
         "zh-TW": {
-          "title": "WireDock",
-          "desc": "WireDock",
+          "title": "bitstudy",
+          "desc": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
           "tags": [
-            "Python"
+            "Astro"
           ]
         },
         "ja": {
-          "title": "WireDock",
-          "desc": "WireDock",
+          "title": "bitstudy",
+          "desc": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
           "tags": [
-            "Python"
+            "Astro"
           ]
         },
         "en": {
-          "title": "WireDock",
-          "desc": "WireDock",
+          "title": "bitstudy",
+          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
           "tags": [
-            "Python"
+            "Astro"
           ]
         },
         "ko": {
-          "title": "WireDock",
-          "desc": "WireDock",
+          "title": "bitstudy",
+          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
           "tags": [
-            "Python"
+            "Astro"
           ]
         },
         "es": {
-          "title": "WireDock",
-          "desc": "WireDock",
+          "title": "bitstudy",
+          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
           "tags": [
-            "Python"
+            "Astro"
           ]
         }
       }
@@ -429,6 +429,55 @@ const DATA = {
       }
     },
     {
+      "repo": "WireDock",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "StormwatchSAR",
       "tag": "",
       "file": "",
@@ -473,55 +522,6 @@ const DATA = {
           "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
           "tags": [
             "C#"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "bitstudy",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "bitstudy",
-          "desc": "位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "zh-TW": {
-          "title": "bitstudy",
-          "desc": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "ja": {
-          "title": "bitstudy",
-          "desc": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "en": {
-          "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "ko": {
-          "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-          "tags": [
-            "Astro"
-          ]
-        },
-        "es": {
-          "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-          "tags": [
-            "Astro"
           ]
         }
       }
