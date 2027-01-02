@@ -429,290 +429,6 @@ const DATA = {
       }
     },
     {
-      "repo": "WireDock",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "WireDock",
-          "desc": "WireDock",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "WireDock",
-          "desc": "WireDock",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "WireDock",
-          "desc": "WireDock",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "WireDock",
-          "desc": "WireDock",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "WireDock",
-          "desc": "WireDock",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "WireDock",
-          "desc": "WireDock",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "StormwatchSAR",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "StormwatchSAR",
-          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
-          "tags": [
-            "C#"
-          ]
-        },
-        "zh-TW": {
-          "title": "StormwatchSAR",
-          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ja": {
-          "title": "StormwatchSAR",
-          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
-          "tags": [
-            "C#"
-          ]
-        },
-        "en": {
-          "title": "StormwatchSAR",
-          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ko": {
-          "title": "StormwatchSAR",
-          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
-          "tags": [
-            "C#"
-          ]
-        },
-        "es": {
-          "title": "StormwatchSAR",
-          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
-          "tags": [
-            "C#"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "Toolbox",
-      "tag": "exe",
-      "file": "Toolbox-Setup-1.0.6.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "Toolbox",
-          "desc": "一个多功能的实用工具箱集合，把常用小工具集中在一个地方，方便随时取用。",
-          "tags": [
-            "JavaScript",
-            "工具箱"
-          ]
-        },
-        "zh-TW": {
-          "title": "Toolbox",
-          "desc": "一個多功能的實用工具箱集合，把常用小工具集中在一個地方，方便隨時取用。",
-          "tags": [
-            "JavaScript",
-            "工具箱"
-          ]
-        },
-        "ja": {
-          "title": "Toolbox",
-          "desc": "便利なツールをまとめたマルチユーティリティボックス。よく使う小物を一か所に集めて、いつでもすぐに使えます。",
-          "tags": [
-            "JavaScript",
-            "ツールボックス"
-          ]
-        },
-        "en": {
-          "title": "Toolbox",
-          "desc": "A versatile toolbox that gathers everyday utilities in one place so they're always at hand.",
-          "tags": [
-            "JavaScript",
-            "Toolbox"
-          ]
-        },
-        "ko": {
-          "title": "Toolbox",
-          "desc": "다양한 유틸리티를 모아둔 실용적인 도구 상자. 자주 쓰는 도구를 한곳에 모아 언제든 꺼내 쓸 수 있습니다.",
-          "tags": [
-            "JavaScript",
-            "도구 상자"
-          ]
-        },
-        "es": {
-          "title": "Toolbox",
-          "desc": "Una caja de herramientas versátil que reúne utilidades cotidianas en un solo lugar para tenerlas siempre a mano.",
-          "tags": [
-            "JavaScript",
-            "Caja de herramientas"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/Toolbox",
-      "detail": "detail.html?id=Toolbox",
-      "download": "https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
-    },
-    {
-      "repo": "File-Transfer",
-      "tag": "windows",
-      "file": "LANQuickShare-ZH-Portable.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "区网快传 File Transfer",
-          "desc": "同一 Wi-Fi 下电脑间传文字与任意文件，免登录、免云端。手机浏览器打开网址即可上传和接收，内置 UDP 搜索、手动 IP、拖放传档与记录。",
-          "tags": [
-            "Python",
-            "局域网",
-            "文件传输"
-          ]
-        },
-        "zh-TW": {
-          "title": "區網快傳 File Transfer",
-          "desc": "同一 Wi-Fi 下電腦間傳文字與任意檔案，免登入、免雲端。手機瀏覽器開啟網址即可上傳和接收，內建 UDP 搜尋、手動 IP、拖放傳檔與記錄。",
-          "tags": [
-            "Python",
-            "區域網路",
-            "檔案傳輸"
-          ]
-        },
-        "ja": {
-          "title": "LAN Quick Share",
-          "desc": "同じ Wi-Fi 内で PC 間がテキストや任意のファイルを送受信できるツール。ログインもクラウドも不要。スマホのブラウザで URL を開くだけでアップロード・受信が可能。UDP 検索、手動 IP、ドラッグ＆ドロップ転送、履歴を内蔵。",
-          "tags": [
-            "Python",
-            "ローカルネットワーク",
-            "ファイル転送"
-          ]
-        },
-        "en": {
-          "title": "LAN Quick Share",
-          "desc": "Send text and any files between PCs on the same Wi-Fi — no login, no cloud. Open the URL in a phone browser to upload or receive. Includes UDP discovery, manual IP, drag-and-drop transfers and history.",
-          "tags": [
-            "Python",
-            "LAN",
-            "File transfer"
-          ]
-        },
-        "ko": {
-          "title": "区网快传 File Transfer",
-          "desc": "같은 Wi-Fi에서 PC 간에 글자와 파일을 주고받습니다. 로그인도 클라우드도 필요 없습니다. 모바일 브라우저로 주소를 열어 업로드·수신할 수 있고, UDP 검색·수동 IP·드래그 앤 드롭·기록 기능을 갖췄습니다.",
-          "tags": [
-            "Python",
-            "근거리 통신망",
-            "파일 전송"
-          ]
-        },
-        "es": {
-          "title": "LAN Quick Share",
-          "desc": "Envía texto y archivos entre PCs en la misma Wi-Fi, sin inicio de sesión ni nube. Abre la URL en el móvil para subir o recibir. Incluye descubrimiento UDP, IP manual, arrastrar y soltar e historial.",
-          "tags": [
-            "Python",
-            "LAN",
-            "Transferencia de archivos"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/File-Transfer",
-      "detail": "detail.html?id=File-Transfer",
-      "download": "https://github.com/alanchan-io/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
-    },
-    {
-      "repo": "Note-app",
-      "tag": "Windows",
-      "file": "NoteApp-V1.0.0.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "Note App",
-          "desc": "极简的本地优先桌面笔记应用，支持标准化文件命名、内置回收站，并提供可携带的 Windows 版本。",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "笔记"
-          ]
-        },
-        "zh-TW": {
-          "title": "Note App",
-          "desc": "極簡的本地優先桌面筆記應用程式，支援標準化檔案命名、內建回收桶，並提供可攜式 Windows 版本。",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "筆記"
-          ]
-        },
-        "ja": {
-          "title": "Note App",
-          "desc": "ミニマルなローカルファーストのデスクトップメモアプリ。ファイル名の標準化、ゴミ箱機能を内蔵し、ポータブル版の Windows ビルドも提供。",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "メモ"
-          ]
-        },
-        "en": {
-          "title": "Note App",
-          "desc": "A minimalist local-first desktop note app with standardized file naming and a built-in trash bin. A portable Windows build is available.",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "Notes"
-          ]
-        },
-        "ko": {
-          "title": "Note App",
-          "desc": "미니멀한 로컬 우선 데스크톱 메모 앱. 파일 이름 표준화, 휴지통 기능을 내장하고 포터블 Windows 버전을 제공합니다.",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "메모"
-          ]
-        },
-        "es": {
-          "title": "Note App",
-          "desc": "Una aplicación de notas de escritorio minimalista y local-first con nombres de archivo estandarizados y papelera integrada. Hay una versión portable para Windows.",
-          "tags": [
-            "JavaScript",
-            "Electron",
-            "Notas"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/Note-app",
-      "detail": "detail.html?id=Note-app",
-      "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
-    },
-    {
       "repo": "Password-Generator",
       "tag": "windows",
       "file": "Secure-Password-Generator-Portable-ZH.exe",
@@ -775,526 +491,6 @@ const DATA = {
       "github": "https://github.com/alanchan-io/Password-Generator",
       "detail": "detail.html?id=Password-Generator",
       "download": "https://github.com/alanchan-io/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
-    },
-    {
-      "repo": "TopMostPin",
-      "tag": "window",
-      "file": "TopMostPin.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "TopMostPin",
-          "desc": "Windows 托盘小工具：Ctrl+Alt+L 一键把指定窗口锁定置顶，并带高亮边框。",
-          "tags": [
-            "C#",
-            "Windows",
-            "效率"
-          ]
-        },
-        "zh-TW": {
-          "title": "TopMostPin",
-          "desc": "Windows 托盤小工具：Ctrl+Alt+L 一鍵把指定視窗鎖定置頂，並帶高亮框線。",
-          "tags": [
-            "C#",
-            "Windows",
-            "效率"
-          ]
-        },
-        "ja": {
-          "title": "TopMostPin",
-          "desc": "Windows トレイユーティリティ。Ctrl+Alt+L で指定ウィンドウを最前面に固定し、ハイライト枠を表示します。",
-          "tags": [
-            "C#",
-            "Windows",
-            "生産性"
-          ]
-        },
-        "en": {
-          "title": "TopMostPin",
-          "desc": "A Windows tray utility: press Ctrl+Alt+L to pin a chosen window on top, with a highlighted border.",
-          "tags": [
-            "C#",
-            "Windows",
-            "Productivity"
-          ]
-        },
-        "ko": {
-          "title": "TopMostPin",
-          "desc": "Windows 트레이 유틸리티: Ctrl+Alt+L로 지정한 창을 한 번에 맨 위에 고정하고 강조 테두리를 표시합니다.",
-          "tags": [
-            "C#",
-            "Windows",
-            "생산성"
-          ]
-        },
-        "es": {
-          "title": "TopMostPin",
-          "desc": "Una utilidad de bandeja para Windows: pulsa Ctrl+Alt+L para fijar una ventana elegida en primer plano, con un borde resaltado.",
-          "tags": [
-            "C#",
-            "Windows",
-            "Productividad"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/TopMostPin",
-      "detail": "detail.html?id=TopMostPin",
-      "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
-    },
-    {
-      "repo": "CoreFactory",
-      "tag": "v0.4.0",
-      "file": "CoreFactory2D.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "星核工厂：无尽深空",
-          "desc": "2D 俯视角异星自动化工厂 × 虫潮生存游戏。采矿、传送带物流、熔炼组装、电力网与逻辑电路，建造自动运转的工厂；定时虫潮来袭时用炮塔防守，向五颗星球与无尽深空扩张。",
-          "tags": [
-            "C#",
-            "自动化",
-            "生存"
-          ]
-        },
-        "zh-TW": {
-          "title": "星核工廠：無盡深空",
-          "desc": "2D 俯視角異星自動化工廠 × 蟲潮生存遊戲。採礦、輸送帶物流、冶煉組裝、電力網與邏輯電路，建造自動運轉的工廠；定時蟲潮來襲時用砲塔防守，向五顆星球與無盡深空擴張。",
-          "tags": [
-            "C#",
-            "自動化",
-            "生存"
-          ]
-        },
-        "ja": {
-          "title": "コアファクトリー：無限の深宇宙",
-          "desc": "2D 見下ろし型の異星自動化ファクトリー × 虫潮サバイバルゲーム。採掘、ベルト輸送、製錬・組み立て、電力網と論理回路で自動工場を築き、定期的な虫の襲来はタレットで防ぎながら五つの惑星へ拡大する。",
-          "tags": [
-            "C#",
-            "自動化",
-            "サバイバル"
-          ]
-        },
-        "en": {
-          "title": "Core Factory: Infinite Horizon",
-          "desc": "A top-down 2D alien automation factory × bug-swarm survival game. Mine ore, build conveyor logistics, smelting and assembly lines, power grids and logic circuits, then defend your empire against timed bug waves across five planets.",
-          "tags": [
-            "C#",
-            "Automation",
-            "Survival"
-          ]
-        },
-        "ko": {
-          "title": "Core Factory: 무한 심우주",
-          "desc": "2D 탑다운 외계 자동화 공장 × 벌레 떼 생존 게임. 채굴, 컨베이어 물류, 제련·조립, 전력망과 논리 회로로 자동 공장을 만들고, 주기적인 벌레 습격을 포탑으로 방어하며 다섯 행성과 무한 심우주로 확장합니다.",
-          "tags": [
-            "C#",
-            "자동화",
-            "생존"
-          ]
-        },
-        "es": {
-          "title": "Core Factory: Infinite Horizon",
-          "desc": "Una fábrica alienígena automatizada × supervivencia de enjambres, en vista cenital 2D. Mina mineral, construye cintas transportadoras, fundición y ensamblaje, redes eléctricas y circuitos lógicos, y defiende tu imperio de oleadas de insectos en cinco planetas.",
-          "tags": [
-            "C#",
-            "Automatización",
-            "Supervivencia"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/CoreFactory",
-      "detail": "detail.html?id=CoreFactory",
-      "download": "https://github.com/alanchan-io/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
-    },
-    {
-      "repo": "CustomTrigger",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "CustomTrigger",
-          "desc": "构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。",
-          "tags": [
-            "C#"
-          ]
-        },
-        "zh-TW": {
-          "title": "CustomTrigger",
-          "desc": "建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ja": {
-          "title": "CustomTrigger",
-          "desc": "ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。",
-          "tags": [
-            "C#"
-          ]
-        },
-        "en": {
-          "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ko": {
-          "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
-          "tags": [
-            "C#"
-          ]
-        },
-        "es": {
-          "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
-          "tags": [
-            "C#"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "PaperMill",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "PaperMill",
-          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "PaperMill",
-          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "PaperMill",
-          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "PaperMill",
-          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "PaperMill",
-          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "PaperMill",
-          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "authored",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "authored",
-          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "authored",
-          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "authored",
-          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "authored",
-          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "authored",
-          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "authored",
-          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "RefShelf",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "RefShelf",
-          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "RefShelf",
-          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "RefShelf",
-          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "RefShelf",
-          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "RefShelf",
-          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "RefShelf",
-          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "SafeShot",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "SafeShot",
-          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "SafeShot",
-          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "SafeShot",
-          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "SafeShot",
-          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "SafeShot",
-          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "SafeShot",
-          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "LogLens",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "LogLens",
-          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "LogLens",
-          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "LogLens",
-          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "LogLens",
-          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "LogLens",
-          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "LogLens",
-          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "phone-mic-cam-share",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "phone-mic-cam-share",
-          "desc": "phone-mic-cam-share",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "phone-mic-cam-share",
-          "desc": "phone-mic-cam-share",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "phone-mic-cam-share",
-          "desc": "phone-mic-cam-share",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "phone-mic-cam-share",
-          "desc": "phone-mic-cam-share",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "phone-mic-cam-share",
-          "desc": "phone-mic-cam-share",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "phone-mic-cam-share",
-          "desc": "phone-mic-cam-share",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "easy-tools",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "easy-tools",
-          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "easy-tools",
-          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "easy-tools",
-          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "easy-tools",
-          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "easy-tools",
-          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "easy-tools",
-          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
     },
     {
       "repo": "nanotimer",
@@ -1361,48 +557,739 @@ const DATA = {
       "download": "https://github.com/alanchan-io/nanotimer/releases/download/v1.1.8/nanotimer-1.1.8-portable.exe"
     },
     {
-      "repo": "kotoba-dojo",
+      "repo": "GhostNote",
+      "tag": "v1.1.0",
+      "file": "GhostNote-zh-cn-v1.1.0-win-x64.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "GhostNote",
+          "desc": "把一句话刻在桌面上，永远置顶、鼠标穿透的 Windows 小工具。",
+          "tags": [
+            "C#",
+            "WPF",
+            "桌面小工具"
+          ]
+        },
+        "zh-TW": {
+          "title": "GhostNote",
+          "desc": "把一句話刻在桌面上，永遠置頂、滑鼠穿透的 Windows 小工具。",
+          "tags": [
+            "C#",
+            "WPF",
+            "桌面小工具"
+          ]
+        },
+        "ja": {
+          "title": "GhostNote",
+          "desc": "一文をデスクトップに刻み込む、常に最前面でマウスを透過する Windows ユーティリティ。",
+          "tags": [
+            "C#",
+            "WPF",
+            "デスクトップガジェット"
+          ]
+        },
+        "en": {
+          "title": "GhostNote",
+          "desc": "A Windows utility that pins a note onto your desktop — always on top, with mouse clicks passing through.",
+          "tags": [
+            "C#",
+            "WPF",
+            "Desktop widget"
+          ]
+        },
+        "ko": {
+          "title": "GhostNote",
+          "desc": "한 문장을 바탕화면에 새겨 항상 맨 위에 띄우고 마우스는 통과시키는 Windows 유틸리티.",
+          "tags": [
+            "C#",
+            "WPF",
+            "데스크톱 위젯"
+          ]
+        },
+        "es": {
+          "title": "GhostNote",
+          "desc": "Una utilidad de Windows que fija una nota en el escritorio, siempre encima y dejando pasar el ratón a través de ella.",
+          "tags": [
+            "C#",
+            "WPF",
+            "Widget de escritorio"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/GhostNote",
+      "detail": "detail.html?id=GhostNote",
+      "download": "https://github.com/alanchan-io/GhostNote/releases/download/v1.1.0/GhostNote-zh-cn-v1.1.0-win-x64.exe"
+    },
+    {
+      "repo": "CoreFactory",
+      "tag": "v0.4.0",
+      "file": "CoreFactory2D.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "星核工厂：无尽深空",
+          "desc": "2D 俯视角异星自动化工厂 × 虫潮生存游戏。采矿、传送带物流、熔炼组装、电力网与逻辑电路，建造自动运转的工厂；定时虫潮来袭时用炮塔防守，向五颗星球与无尽深空扩张。",
+          "tags": [
+            "C#",
+            "自动化",
+            "生存"
+          ]
+        },
+        "zh-TW": {
+          "title": "星核工廠：無盡深空",
+          "desc": "2D 俯視角異星自動化工廠 × 蟲潮生存遊戲。採礦、輸送帶物流、冶煉組裝、電力網與邏輯電路，建造自動運轉的工廠；定時蟲潮來襲時用砲塔防守，向五顆星球與無盡深空擴張。",
+          "tags": [
+            "C#",
+            "自動化",
+            "生存"
+          ]
+        },
+        "ja": {
+          "title": "コアファクトリー：無限の深宇宙",
+          "desc": "2D 見下ろし型の異星自動化ファクトリー × 虫潮サバイバルゲーム。採掘、ベルト輸送、製錬・組み立て、電力網と論理回路で自動工場を築き、定期的な虫の襲来はタレットで防ぎながら五つの惑星へ拡大する。",
+          "tags": [
+            "C#",
+            "自動化",
+            "サバイバル"
+          ]
+        },
+        "en": {
+          "title": "Core Factory: Infinite Horizon",
+          "desc": "A top-down 2D alien automation factory × bug-swarm survival game. Mine ore, build conveyor logistics, smelting and assembly lines, power grids and logic circuits, then defend your empire against timed bug waves across five planets.",
+          "tags": [
+            "C#",
+            "Automation",
+            "Survival"
+          ]
+        },
+        "ko": {
+          "title": "Core Factory: 무한 심우주",
+          "desc": "2D 탑다운 외계 자동화 공장 × 벌레 떼 생존 게임. 채굴, 컨베이어 물류, 제련·조립, 전력망과 논리 회로로 자동 공장을 만들고, 주기적인 벌레 습격을 포탑으로 방어하며 다섯 행성과 무한 심우주로 확장합니다.",
+          "tags": [
+            "C#",
+            "자동화",
+            "생존"
+          ]
+        },
+        "es": {
+          "title": "Core Factory: Infinite Horizon",
+          "desc": "Una fábrica alienígena automatizada × supervivencia de enjambres, en vista cenital 2D. Mina mineral, construye cintas transportadoras, fundición y ensamblaje, redes eléctricas y circuitos lógicos, y defiende tu imperio de oleadas de insectos en cinco planetas.",
+          "tags": [
+            "C#",
+            "Automatización",
+            "Supervivencia"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/CoreFactory",
+      "detail": "detail.html?id=CoreFactory",
+      "download": "https://github.com/alanchan-io/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
+    },
+    {
+      "repo": "PixelPet",
+      "tag": "v1.0.0",
+      "file": "PixelPet-zh-CN.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "PixelPet",
+          "desc": "像素风宠物养成模拟器，支持 HTML/CSS/JS 与 C# WebView2 两种版本，提供中文、英文、日文界面。",
+          "tags": [
+            "JavaScript",
+            "C#",
+            "游戏"
+          ]
+        },
+        "zh-TW": {
+          "title": "PixelPet",
+          "desc": "像素風寵物養成模擬器，支援 HTML/CSS/JS 與 C# WebView2 兩種版本，提供中文、英文、日文介面。",
+          "tags": [
+            "JavaScript",
+            "C#",
+            "遊戲"
+          ]
+        },
+        "ja": {
+          "title": "PixelPet",
+          "desc": "ピクセルアートのペット育成シミュレーター。HTML/CSS/JS 版と C# WebView2 版を提供し、日本語・英語・中国語のインターフェースに対応。",
+          "tags": [
+            "JavaScript",
+            "C#",
+            "ゲーム"
+          ]
+        },
+        "en": {
+          "title": "PixelPet",
+          "desc": "A pixel-art pet raising simulator with HTML/CSS/JS and C# WebView2 versions, available in Chinese, English and Japanese.",
+          "tags": [
+            "JavaScript",
+            "C#",
+            "Game"
+          ]
+        },
+        "ko": {
+          "title": "PixelPet",
+          "desc": "픽셀 아트 펫 육성 시뮬레이터. HTML/CSS/JS와 C# WebView2 두 버전을 제공하며 한국어·영어·일본어·중국어 인터페이스를 지원합니다.",
+          "tags": [
+            "JavaScript",
+            "C#",
+            "게임"
+          ]
+        },
+        "es": {
+          "title": "PixelPet",
+          "desc": "Un simulador de crianza de mascotas en pixel art con versiones HTML/CSS/JS y C# WebView2, disponible en chino, inglés, japonés y coreano.",
+          "tags": [
+            "JavaScript",
+            "C#",
+            "Juego"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/PixelPet",
+      "detail": "detail.html?id=PixelPet",
+      "download": "https://github.com/alanchan-io/PixelPet/releases/download/v1.0.0/PixelPet-zh-CN.exe"
+    },
+    {
+      "repo": "FileBox",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "kotoba-dojo",
-          "desc": "日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页",
+          "title": "FileBox",
+          "desc": "FileBox",
+          "tags": [
+            "C#"
+          ]
+        },
+        "zh-TW": {
+          "title": "FileBox",
+          "desc": "FileBox",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ja": {
+          "title": "FileBox",
+          "desc": "FileBox",
+          "tags": [
+            "C#"
+          ]
+        },
+        "en": {
+          "title": "FileBox",
+          "desc": "FileBox",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ko": {
+          "title": "FileBox",
+          "desc": "FileBox",
+          "tags": [
+            "C#"
+          ]
+        },
+        "es": {
+          "title": "FileBox",
+          "desc": "FileBox",
+          "tags": [
+            "C#"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "CustomTrigger",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "CustomTrigger",
+          "desc": "构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。",
+          "tags": [
+            "C#"
+          ]
+        },
+        "zh-TW": {
+          "title": "CustomTrigger",
+          "desc": "建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ja": {
+          "title": "CustomTrigger",
+          "desc": "ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。",
+          "tags": [
+            "C#"
+          ]
+        },
+        "en": {
+          "title": "CustomTrigger",
+          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ko": {
+          "title": "CustomTrigger",
+          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "tags": [
+            "C#"
+          ]
+        },
+        "es": {
+          "title": "CustomTrigger",
+          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "tags": [
+            "C#"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "LocalPicPress",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "LocalPicPress",
+          "desc": "LocalPicPress",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "kotoba-dojo",
-          "desc": "日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁",
+          "title": "LocalPicPress",
+          "desc": "LocalPicPress",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "kotoba-dojo",
-          "desc": "日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ",
+          "title": "LocalPicPress",
+          "desc": "LocalPicPress",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "title": "LocalPicPress",
+          "desc": "LocalPicPress",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "title": "LocalPicPress",
+          "desc": "LocalPicPress",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "title": "LocalPicPress",
+          "desc": "LocalPicPress",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "WireDock",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "LocalMetaClean",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "LocalMetaClean",
+          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "LocalMetaClean",
+          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "LocalMetaClean",
+          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "LocalMetaClean",
+          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "LocalMetaClean",
+          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "LocalMetaClean",
+          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "authored",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "SafeShot",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "Toolbox",
+      "tag": "exe",
+      "file": "Toolbox-Setup-1.0.6.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "Toolbox",
+          "desc": "一个多功能的实用工具箱集合，把常用小工具集中在一个地方，方便随时取用。",
+          "tags": [
+            "JavaScript",
+            "工具箱"
+          ]
+        },
+        "zh-TW": {
+          "title": "Toolbox",
+          "desc": "一個多功能的實用工具箱集合，把常用小工具集中在一個地方，方便隨時取用。",
+          "tags": [
+            "JavaScript",
+            "工具箱"
+          ]
+        },
+        "ja": {
+          "title": "Toolbox",
+          "desc": "便利なツールをまとめたマルチユーティリティボックス。よく使う小物を一か所に集めて、いつでもすぐに使えます。",
+          "tags": [
+            "JavaScript",
+            "ツールボックス"
+          ]
+        },
+        "en": {
+          "title": "Toolbox",
+          "desc": "A versatile toolbox that gathers everyday utilities in one place so they're always at hand.",
+          "tags": [
+            "JavaScript",
+            "Toolbox"
+          ]
+        },
+        "ko": {
+          "title": "Toolbox",
+          "desc": "다양한 유틸리티를 모아둔 실용적인 도구 상자. 자주 쓰는 도구를 한곳에 모아 언제든 꺼내 쓸 수 있습니다.",
+          "tags": [
+            "JavaScript",
+            "도구 상자"
+          ]
+        },
+        "es": {
+          "title": "Toolbox",
+          "desc": "Una caja de herramientas versátil que reúne utilidades cotidianas en un solo lugar para tenerlas siempre a mano.",
+          "tags": [
+            "JavaScript",
+            "Caja de herramientas"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/Toolbox",
+      "detail": "detail.html?id=Toolbox",
+      "download": "https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
+    },
+    {
+      "repo": "GestureOS",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "GestureOS",
+          "desc": "GestureOS - 本地手势控制，使用自定义模型",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "GestureOS",
+          "desc": "GestureOS - 本地手勢控制搭配自訂模型",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "GestureOS",
+          "desc": "GestureOS - カスタムモデルを用いたローカルなジェスチャー制御",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "GestureOS",
+          "desc": "GestureOS - local gesture control with custom models",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "GestureOS",
+          "desc": "GestureOS - local gesture control with custom models",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "GestureOS",
+          "desc": "GestureOS - local gesture control with custom models",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "downloads-organizer",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "downloads-organizer",
+          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "downloads-organizer",
+          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "downloads-organizer",
+          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "downloads-organizer",
+          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "downloads-organizer",
+          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "downloads-organizer",
+          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "KeyVault",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "KeyVault",
+          "desc": "KeyVault",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "KeyVault",
+          "desc": "KeyVault",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "KeyVault",
+          "desc": "KeyVault",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "KeyVault",
+          "desc": "KeyVault",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "KeyVault",
+          "desc": "KeyVault",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "KeyVault",
+          "desc": "KeyVault",
           "tags": [
             "Python"
           ]
@@ -1474,6 +1361,541 @@ const DATA = {
       "download": "https://github.com/alanchan-io/corpus-canvas/releases/download/v1.5.8/CorpusCanvas-Portable-1.5.8.exe"
     },
     {
+      "repo": "TopMostPin",
+      "tag": "window",
+      "file": "TopMostPin.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "TopMostPin",
+          "desc": "Windows 托盘小工具：Ctrl+Alt+L 一键把指定窗口锁定置顶，并带高亮边框。",
+          "tags": [
+            "C#",
+            "Windows",
+            "效率"
+          ]
+        },
+        "zh-TW": {
+          "title": "TopMostPin",
+          "desc": "Windows 托盤小工具：Ctrl+Alt+L 一鍵把指定視窗鎖定置頂，並帶高亮框線。",
+          "tags": [
+            "C#",
+            "Windows",
+            "效率"
+          ]
+        },
+        "ja": {
+          "title": "TopMostPin",
+          "desc": "Windows トレイユーティリティ。Ctrl+Alt+L で指定ウィンドウを最前面に固定し、ハイライト枠を表示します。",
+          "tags": [
+            "C#",
+            "Windows",
+            "生産性"
+          ]
+        },
+        "en": {
+          "title": "TopMostPin",
+          "desc": "A Windows tray utility: press Ctrl+Alt+L to pin a chosen window on top, with a highlighted border.",
+          "tags": [
+            "C#",
+            "Windows",
+            "Productivity"
+          ]
+        },
+        "ko": {
+          "title": "TopMostPin",
+          "desc": "Windows 트레이 유틸리티: Ctrl+Alt+L로 지정한 창을 한 번에 맨 위에 고정하고 강조 테두리를 표시합니다.",
+          "tags": [
+            "C#",
+            "Windows",
+            "생산성"
+          ]
+        },
+        "es": {
+          "title": "TopMostPin",
+          "desc": "Una utilidad de bandeja para Windows: pulsa Ctrl+Alt+L para fijar una ventana elegida en primer plano, con un borde resaltado.",
+          "tags": [
+            "C#",
+            "Windows",
+            "Productividad"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/TopMostPin",
+      "detail": "detail.html?id=TopMostPin",
+      "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
+    },
+    {
+      "repo": "Note-app",
+      "tag": "Windows",
+      "file": "NoteApp-V1.0.0.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "Note App",
+          "desc": "极简的本地优先桌面笔记应用，支持标准化文件命名、内置回收站，并提供可携带的 Windows 版本。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "笔记"
+          ]
+        },
+        "zh-TW": {
+          "title": "Note App",
+          "desc": "極簡的本地優先桌面筆記應用程式，支援標準化檔案命名、內建回收桶，並提供可攜式 Windows 版本。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "筆記"
+          ]
+        },
+        "ja": {
+          "title": "Note App",
+          "desc": "ミニマルなローカルファーストのデスクトップメモアプリ。ファイル名の標準化、ゴミ箱機能を内蔵し、ポータブル版の Windows ビルドも提供。",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "メモ"
+          ]
+        },
+        "en": {
+          "title": "Note App",
+          "desc": "A minimalist local-first desktop note app with standardized file naming and a built-in trash bin. A portable Windows build is available.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "Notes"
+          ]
+        },
+        "ko": {
+          "title": "Note App",
+          "desc": "미니멀한 로컬 우선 데스크톱 메모 앱. 파일 이름 표준화, 휴지통 기능을 내장하고 포터블 Windows 버전을 제공합니다.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "메모"
+          ]
+        },
+        "es": {
+          "title": "Note App",
+          "desc": "Una aplicación de notas de escritorio minimalista y local-first con nombres de archivo estandarizados y papelera integrada. Hay una versión portable para Windows.",
+          "tags": [
+            "JavaScript",
+            "Electron",
+            "Notas"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/Note-app",
+      "detail": "detail.html?id=Note-app",
+      "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
+    },
+    {
+      "repo": "phone-mic-cam-share",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "StormwatchSAR",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "StormwatchSAR",
+          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
+          "tags": [
+            "C#"
+          ]
+        },
+        "zh-TW": {
+          "title": "StormwatchSAR",
+          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ja": {
+          "title": "StormwatchSAR",
+          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
+          "tags": [
+            "C#"
+          ]
+        },
+        "en": {
+          "title": "StormwatchSAR",
+          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
+          "tags": [
+            "C#"
+          ]
+        },
+        "ko": {
+          "title": "StormwatchSAR",
+          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
+          "tags": [
+            "C#"
+          ]
+        },
+        "es": {
+          "title": "StormwatchSAR",
+          "desc": "破浪救援 Stormwatch SAR — Unity 6 URP procedural photoreal marine SAR & 7.2 km open-world exploration game",
+          "tags": [
+            "C#"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "File-Transfer",
+      "tag": "windows",
+      "file": "LANQuickShare-ZH-Portable.exe",
+      "i18n": {
+        "zh-CN": {
+          "title": "区网快传 File Transfer",
+          "desc": "同一 Wi-Fi 下电脑间传文字与任意文件，免登录、免云端。手机浏览器打开网址即可上传和接收，内置 UDP 搜索、手动 IP、拖放传档与记录。",
+          "tags": [
+            "Python",
+            "局域网",
+            "文件传输"
+          ]
+        },
+        "zh-TW": {
+          "title": "區網快傳 File Transfer",
+          "desc": "同一 Wi-Fi 下電腦間傳文字與任意檔案，免登入、免雲端。手機瀏覽器開啟網址即可上傳和接收，內建 UDP 搜尋、手動 IP、拖放傳檔與記錄。",
+          "tags": [
+            "Python",
+            "區域網路",
+            "檔案傳輸"
+          ]
+        },
+        "ja": {
+          "title": "LAN Quick Share",
+          "desc": "同じ Wi-Fi 内で PC 間がテキストや任意のファイルを送受信できるツール。ログインもクラウドも不要。スマホのブラウザで URL を開くだけでアップロード・受信が可能。UDP 検索、手動 IP、ドラッグ＆ドロップ転送、履歴を内蔵。",
+          "tags": [
+            "Python",
+            "ローカルネットワーク",
+            "ファイル転送"
+          ]
+        },
+        "en": {
+          "title": "LAN Quick Share",
+          "desc": "Send text and any files between PCs on the same Wi-Fi — no login, no cloud. Open the URL in a phone browser to upload or receive. Includes UDP discovery, manual IP, drag-and-drop transfers and history.",
+          "tags": [
+            "Python",
+            "LAN",
+            "File transfer"
+          ]
+        },
+        "ko": {
+          "title": "区网快传 File Transfer",
+          "desc": "같은 Wi-Fi에서 PC 간에 글자와 파일을 주고받습니다. 로그인도 클라우드도 필요 없습니다. 모바일 브라우저로 주소를 열어 업로드·수신할 수 있고, UDP 검색·수동 IP·드래그 앤 드롭·기록 기능을 갖췄습니다.",
+          "tags": [
+            "Python",
+            "근거리 통신망",
+            "파일 전송"
+          ]
+        },
+        "es": {
+          "title": "LAN Quick Share",
+          "desc": "Envía texto y archivos entre PCs en la misma Wi-Fi, sin inicio de sesión ni nube. Abre la URL en el móvil para subir o recibir. Incluye descubrimiento UDP, IP manual, arrastrar y soltar e historial.",
+          "tags": [
+            "Python",
+            "LAN",
+            "Transferencia de archivos"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/File-Transfer",
+      "detail": "detail.html?id=File-Transfer",
+      "download": "https://github.com/alanchan-io/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
+    },
+    {
+      "repo": "PaperMill",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "RefShelf",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "LogLens",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "easy-tools",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "kotoba-dojo",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "kotoba-dojo",
+          "desc": "日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "kotoba-dojo",
+          "desc": "日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "kotoba-dojo",
+          "desc": "日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "kotoba-dojo",
+          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "kotoba-dojo",
+          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "kotoba-dojo",
+          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
       "repo": "claude-notify",
       "tag": "",
       "file": "",
@@ -1523,70 +1945,6 @@ const DATA = {
       }
     },
     {
-      "repo": "PixelPet",
-      "tag": "v1.0.0",
-      "file": "PixelPet-zh-CN.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "PixelPet",
-          "desc": "像素风宠物养成模拟器，支持 HTML/CSS/JS 与 C# WebView2 两种版本，提供中文、英文、日文界面。",
-          "tags": [
-            "JavaScript",
-            "C#",
-            "游戏"
-          ]
-        },
-        "zh-TW": {
-          "title": "PixelPet",
-          "desc": "像素風寵物養成模擬器，支援 HTML/CSS/JS 與 C# WebView2 兩種版本，提供中文、英文、日文介面。",
-          "tags": [
-            "JavaScript",
-            "C#",
-            "遊戲"
-          ]
-        },
-        "ja": {
-          "title": "PixelPet",
-          "desc": "ピクセルアートのペット育成シミュレーター。HTML/CSS/JS 版と C# WebView2 版を提供し、日本語・英語・中国語のインターフェースに対応。",
-          "tags": [
-            "JavaScript",
-            "C#",
-            "ゲーム"
-          ]
-        },
-        "en": {
-          "title": "PixelPet",
-          "desc": "A pixel-art pet raising simulator with HTML/CSS/JS and C# WebView2 versions, available in Chinese, English and Japanese.",
-          "tags": [
-            "JavaScript",
-            "C#",
-            "Game"
-          ]
-        },
-        "ko": {
-          "title": "PixelPet",
-          "desc": "픽셀 아트 펫 육성 시뮬레이터. HTML/CSS/JS와 C# WebView2 두 버전을 제공하며 한국어·영어·일본어·중국어 인터페이스를 지원합니다.",
-          "tags": [
-            "JavaScript",
-            "C#",
-            "게임"
-          ]
-        },
-        "es": {
-          "title": "PixelPet",
-          "desc": "Un simulador de crianza de mascotas en pixel art con versiones HTML/CSS/JS y C# WebView2, disponible en chino, inglés, japonés y coreano.",
-          "tags": [
-            "JavaScript",
-            "C#",
-            "Juego"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/PixelPet",
-      "detail": "detail.html?id=PixelPet",
-      "download": "https://github.com/alanchan-io/PixelPet/releases/download/v1.0.0/PixelPet-zh-CN.exe"
-    },
-    {
       "repo": "ModelWorkbench",
       "tag": "",
       "file": "",
@@ -1631,217 +1989,6 @@ const DATA = {
           "desc": "Train a small character-level GPT from scratch with a polished GUI.",
           "tags": [
             "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "LocalMetaClean",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "GhostNote",
-      "tag": "v1.1.0",
-      "file": "GhostNote-zh-cn-v1.1.0-win-x64.exe",
-      "i18n": {
-        "zh-CN": {
-          "title": "GhostNote",
-          "desc": "把一句话刻在桌面上，永远置顶、鼠标穿透的 Windows 小工具。",
-          "tags": [
-            "C#",
-            "WPF",
-            "桌面小工具"
-          ]
-        },
-        "zh-TW": {
-          "title": "GhostNote",
-          "desc": "把一句話刻在桌面上，永遠置頂、滑鼠穿透的 Windows 小工具。",
-          "tags": [
-            "C#",
-            "WPF",
-            "桌面小工具"
-          ]
-        },
-        "ja": {
-          "title": "GhostNote",
-          "desc": "一文をデスクトップに刻み込む、常に最前面でマウスを透過する Windows ユーティリティ。",
-          "tags": [
-            "C#",
-            "WPF",
-            "デスクトップガジェット"
-          ]
-        },
-        "en": {
-          "title": "GhostNote",
-          "desc": "A Windows utility that pins a note onto your desktop — always on top, with mouse clicks passing through.",
-          "tags": [
-            "C#",
-            "WPF",
-            "Desktop widget"
-          ]
-        },
-        "ko": {
-          "title": "GhostNote",
-          "desc": "한 문장을 바탕화면에 새겨 항상 맨 위에 띄우고 마우스는 통과시키는 Windows 유틸리티.",
-          "tags": [
-            "C#",
-            "WPF",
-            "데스크톱 위젯"
-          ]
-        },
-        "es": {
-          "title": "GhostNote",
-          "desc": "Una utilidad de Windows que fija una nota en el escritorio, siempre encima y dejando pasar el ratón a través de ella.",
-          "tags": [
-            "C#",
-            "WPF",
-            "Widget de escritorio"
-          ]
-        }
-      },
-      "github": "https://github.com/alanchan-io/GhostNote",
-      "detail": "detail.html?id=GhostNote",
-      "download": "https://github.com/alanchan-io/GhostNote/releases/download/v1.1.0/GhostNote-zh-cn-v1.1.0-win-x64.exe"
-    },
-    {
-      "repo": "GestureOS",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "GestureOS",
-          "desc": "GestureOS - 本地手势控制，使用自定义模型",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "GestureOS",
-          "desc": "GestureOS - 本地手勢控制搭配自訂模型",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "GestureOS",
-          "desc": "GestureOS - カスタムモデルを用いたローカルなジェスチャー制御",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "GestureOS",
-          "desc": "GestureOS - local gesture control with custom models",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "GestureOS",
-          "desc": "GestureOS - local gesture control with custom models",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "GestureOS",
-          "desc": "GestureOS - local gesture control with custom models",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "FileBox",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "FileBox",
-          "desc": "FileBox",
-          "tags": [
-            "C#"
-          ]
-        },
-        "zh-TW": {
-          "title": "FileBox",
-          "desc": "FileBox",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ja": {
-          "title": "FileBox",
-          "desc": "FileBox",
-          "tags": [
-            "C#"
-          ]
-        },
-        "en": {
-          "title": "FileBox",
-          "desc": "FileBox",
-          "tags": [
-            "C#"
-          ]
-        },
-        "ko": {
-          "title": "FileBox",
-          "desc": "FileBox",
-          "tags": [
-            "C#"
-          ]
-        },
-        "es": {
-          "title": "FileBox",
-          "desc": "FileBox",
-          "tags": [
-            "C#"
           ]
         }
       }
@@ -1973,153 +2120,6 @@ const DATA = {
       "github": "https://github.com/alanchan-io/Chinese-English-bilingual-translation",
       "detail": "detail.html?id=Chinese-English-bilingual-translation",
       "download": "https://github.com/alanchan-io/Chinese-English-bilingual-translation/archive/refs/heads/main.zip"
-    },
-    {
-      "repo": "downloads-organizer",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "KeyVault",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "KeyVault",
-          "desc": "KeyVault",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "KeyVault",
-          "desc": "KeyVault",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "KeyVault",
-          "desc": "KeyVault",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "KeyVault",
-          "desc": "KeyVault",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "KeyVault",
-          "desc": "KeyVault",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "KeyVault",
-          "desc": "KeyVault",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "LocalPicPress",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "LocalPicPress",
-          "desc": "LocalPicPress",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "LocalPicPress",
-          "desc": "LocalPicPress",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "LocalPicPress",
-          "desc": "LocalPicPress",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "LocalPicPress",
-          "desc": "LocalPicPress",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "LocalPicPress",
-          "desc": "LocalPicPress",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "LocalPicPress",
-          "desc": "LocalPicPress",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
     }
   ],
   "articles": []
